@@ -1,0 +1,70 @@
+# Career-Ops Profile Configuration — Pablo Rolando Morales Quiñonez
+# Single source of truth for personal data across all modes.
+
+candidate:
+  full_name: "Pablo Rolando Morales Quiñonez"
+  email: "Pmoralesq98@gmail.com"
+  phone: "+502 3567 3729"
+  location: "Guatemala"
+  linkedin: "linkedin.com/in/pablo-morales-09363224a"
+  portfolio_url: ""
+  github: ""
+
+target_roles:
+  primary:
+    - "QA Tester / QA Engineer"
+    - "QA Mobile (iOS) Tester"
+    - "QA Automation Engineer (Junior)"
+  archetypes:
+    - name: "QA Tester / QA Engineer (Functional)"
+      level: "Junior"
+      fit: "primary"
+    - name: "QA Mobile Tester (iOS / SwiftUI)"
+      level: "Junior"
+      fit: "primary"
+    - name: "API / Services Test Engineer (Postman/SOAPUI)"
+      level: "Junior"
+      fit: "secondary"
+    - name: "QA Automation Engineer"
+      level: "Junior"
+      fit: "secondary"
+    - name: "Software Developer (Node.js/Python, Junior)"
+      level: "Junior"
+      fit: "adjacent"
+
+narrative:
+  headline: "QA Tester con foco en mobile (iOS) y APIs en banca/fintech — inglés B2"
+  exit_story: "QA Tester con ~2 años en banca y fintech (Banco Industrial, BDG), probando apps móviles iOS nativo, APIs y portales de seguridad. Base de desarrollo (Node.js, Python) y maestría en seguridad informática en curso. Inglés B2 me permite roles internacionales con interacción en inglés. Busco roles QA remotos en LATAM o internacionales."
+  superpowers:
+    - "Pruebas de apps móviles iOS nativo (SwiftUI) en entornos bancarios"
+    - "Validación de APIs y servicios con Postman y SOAPUI"
+    - "Lectura de logs y seguimiento de defectos en Azure DevOps"
+    - "Perfil híbrido QA + dev (Node.js/Express, Python/Flask)"
+    - "Inglés B2: comunicación con equipos internacionales"
+  proof_points:
+    - name: "Generador de horarios automáticos (Flask)"
+      url: ""
+      hero_metric: "Algoritmo de búsqueda que genera horarios sin cruces respetando restricciones"
+
+compensation:
+  # Estimaciones iniciales para perfil QA junior — ajustar con datos reales (Glassdoor, Computrabajo GT).
+  target_range: "USD 1K-2K/mes (remoto LATAM) | GTQ a definir (Guatemala local)"
+  currency: "USD/GTQ"
+  minimum: "USD 800/mes"
+  location_flexibility: "Remoto preferente (LATAM / internacional). Guatemala presencial o híbrido también."
+
+location:
+  country: "Guatemala"
+  city: "Guatemala"
+  timezone: "CST (UTC-6)"
+  visa_status: "No requiere patrocinio para roles remotos"
+
+language:
+  modes_dir: "modes"
+  spoken_english: "B2 — puede sostener conversaciones y reuniones en inglés. NO marcar inglés como red-flag; roles que exigen inglés hablado son VIABLES."
+  written_english: "B2"
+
+cv:
+  output_format: "html"
+
+auto_pdf_score_threshold: 3.5

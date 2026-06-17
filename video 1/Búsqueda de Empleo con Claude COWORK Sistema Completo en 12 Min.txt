@@ -1,0 +1,784 @@
+00:36 de las cosas más frustrantes en la vida
+00:38 
+
+00:38 es
+00:40 
+
+00:40 buscar trabajo. Tienes que ir a ver qué
+00:42 
+
+00:42 oportunidades hay, nervioso, buscas eh
+00:47 
+
+00:47 en la chat GPT, o sea, que le haces un
+00:51 
+
+00:51 copy paste a a esa oportunidad, la pones
+00:54 
+
+00:54 en chat GPT, chat GPT ya tiene
+00:57 
+
+00:57 información tuya o la pones eh le dices
+01:00 
+
+01:00 simplemente escríbeme este resumé
+01:03 
+
+01:03 perfecto para esta posición, tú dices,
+01:05 
+
+01:05 "Wow, qué cosa más importante, más
+01:07 
+
+01:07 interesante. Voy a enviar de seguro
+01:10 
+
+01:10 tengo el Espero que lo hayas leído antes
+01:12 
+
+01:12 de enviarlo. Eh, siempre revisa qué es
+01:15 
+
+01:15 lo que te está haciendo la inteligencia
+01:16 
+
+01:16 artificial. Yo hice algo que quizás te
+01:20 
+
+01:20 funcione y te voy a enseñar cómo
+01:22 
+
+01:22 funciona y luego te voy a enseñar cómo
+01:26 
+
+01:26 cómo trabaja. En la descripción eh
+01:29 
+
+01:29 puedes bajar todas las instrucciones,
+01:30 
+
+01:30 puedes bajar todos los promps, puedes
+01:32 
+
+01:32 bajar toda la información, totalmente
+01:34 
+
+01:34 gratis. Ahí lo tienes todo para recrear
+01:37 
+
+01:37 esto. Una aplicación o un sistema, yo le
+01:40 
+
+01:40 llamo un framework eh de inteligencia
+01:43 
+
+01:43 artificial
+01:45 
+
+01:45 para hacer todo este proceso y algunas
+01:48 
+
+01:48 cosas más
+01:50 
+
+01:50 automáticamente.
+01:52 
+
+01:52 Okay. Hay que hacer el sistema primero,
+01:55 
+
+01:55 que es lo que te voy a explicar. Hay que
+01:56 
+
+01:56 crear el los prompts, esto crea unos
+01:59 
+
+01:59 folders, etcétera. Mentina es mi profile
+02:03 
+
+02:03 eh de mentira. Voy a hacer un copy paste
+02:06 
+
+02:06 a este esta oportunidad. Esta
+02:07 
+
+02:07 oportunidad es real, la compañía es real
+02:10 
+
+02:10 también. Y ahora lo vas a poner en la
+02:13 
+
+02:13 plataforma o en el framework que
+02:15 
+
+02:15 creamos. de las paste, le das go y él va
+02:18 
+
+02:18 a empezar a leer. Lo primero que va a
+02:20 
+
+02:20 hacer es tratar de de entender qué es lo
+02:22 
+
+02:22 que tú quieres. En este caso no tenía
+02:24 
+
+02:24 las instrucciones correctas, o sea, que
+02:26 
+
+02:26 me pidió que aclarara, le aclaré, le
+02:29 
+
+02:29 puse, "No, tengo que corre el framework
+02:32 
+
+02:32 en este en esta oportunidad." Okay.
+02:34 
+
+02:34 Empieza a buscar, empieza a crear todo
+02:36 
+
+02:36 el framework, empieza a buscar
+02:38 
+
+02:38 información. Si te fijas a mano derecha,
+02:41 
+
+02:41 tienes los pasos que estás siguiendo
+02:43 
+
+02:43 basado en ese framework. ¿Qué compañía
+02:45 
+
+02:45 es? ¿De dónde es? E si tiene alguna
+02:49 
+
+02:49 noticia reciente, si tuvo algún tipo de
+02:53 
+
+02:53 Esto es buenísimo. Te da un score basado
+02:55 
+
+02:55 en tu información. En amarillo, no lo
+02:58 
+
+02:58 hace automático, te preguntas si quieres
+03:00 
+
+03:00 hacerlo o no. Le estoy dando go,
+03:02 
+
+03:02 decides, mira, no, realmente no quiero
+03:04 
+
+03:04 perder mi tiempo, no quiero este gastar
+03:06 
+
+03:06 tokens en eso, ¿eh? Y no lo haces. Si es
+03:10 
+
+03:10 en amarillo, tienes oportunidades, o
+03:12 
+
+03:12 sea, que te pregunta, ¿quieres hacerlo o
+03:15 
+
+03:15 no quieres hacerlo? Si le das go, pues
+03:17 
+
+03:17 va a ser todo el proceso. Aquí está
+03:19 
+
+03:19 creando el resumé, ves que está pasando
+03:21 
+
+03:21 por todos por todo el las fases. Eh,
+03:24 
+
+03:24 luego crea el
+03:27 
+
+03:27 los otros dos documentos que miramos ya
+03:29 
+
+03:29 mismo y creo todos los documentos en
+03:32 
+
+03:32 Word y en Acrobat. Yo siempre le pido
+03:34 
+
+03:34 que me haga el documento en ambos para
+03:37 
+
+03:37 por si quiero arreglar algo, lo puedo
+03:39 
+
+03:39 hacer. Entonces, eh próximo paso, aquí
+03:43 
+
+03:43 está los documentos, aquí tienes el
+03:46 
+
+03:46 resumé basado en la información que le
+03:49 
+
+03:49 dimos eh y debe estar bastante eh
+03:53 
+
+03:53 dirigido a esa compañía. también la el
+03:56 
+
+03:56 cover letter o la carta para para la
+03:58 
+
+03:58 persona también bien dedicada, bien
+04:01 
+
+04:01 específica para esa compañía, lo hizo
+04:04 
+
+04:04 automático, no le tuviste que dar más
+04:05 
+
+04:05 ninguna información. Te da todos los
+04:07 
+
+04:07 detalles que encontró historias para
+04:09 
+
+04:09 hacer en la en la entrevista, deberías
+04:12 
+
+04:12 darle información. Esto me lo hizo en
+04:14 
+
+04:14 inglés, o sea, que le estoy pidiendo
+04:15 
+
+04:15 ahora que me lo y que me lo haga en
+04:18 
+
+04:18 español y está haciendo todo el proceso
+04:20 
+
+04:20 de nuevo este y convirtiendo ese la
+04:24 
+
+04:24 próxima oportunidad haces lo mismo, le
+04:26 
+
+04:26 haces copy paste, lo tiras en el sistema
+04:28 
+
+04:28 y le das send y te hace todo esto. Ahora
+04:31 
+
+04:31 te explico cómo funciona todo.
+04:36 
+
+04:36 Okay, esto es lo que le vamos a dar a
+04:38 
+
+04:38 Cloud para que cree esta aplicación,
+04:41 
+
+04:41 ¿okay? este framework, este sistema para
+04:43 
+
+04:43 tú eh solicitar trabajo. El prop número
+04:47 
+
+04:47 uno es la base. Te va a decir la
+04:49 
+
+04:49 investigación, va a evaluar, va a decir,
+04:51 
+
+04:51 va a crear, te va a crear todo el
+04:52 
+
+04:52 sistema para tú poder hacer esto y te va
+04:54 
+
+04:54 a crear un folder en donde te va a poner
+04:57 
+
+04:57 todos los los documentos, el cover
+04:60 
+
+04:60 letter, el resumé en PDF, en MD file y
+05:03 
+
+05:03 en y en Word para que los tengas todos.
+05:07 
+
+05:07 No va a inventar. Eso es importante. Eso
+05:09 
+
+05:09 está en el primer prompt. En el segundo
+05:11 
+
+05:11 prompt te va a decir que investigues, va
+05:14 
+
+05:14 a salir al internet, va a ir a buscar
+05:16 
+
+05:16 toda la información sobre esta compañía,
+05:18 
+
+05:18 te la va a traer, la va a poner en un en
+05:20 
+
+05:20 un folder de MD file con toda la
+05:22 
+
+05:22 información, eh, y te va a crear la
+05:25 
+
+05:25 investigación, cuál es el encontrar el
+05:27 
+
+05:27 hing manager, va a encontrar el
+05:29 
+
+05:29 recruitter, va a encontrar a revisar
+05:31 
+
+05:31 quiénes pudieran ser tus compañeros de
+05:34 
+
+05:34 trabajo, eh cuánto tiempo lleva la
+05:37 
+
+05:37 oportunidad. En el tercer prompt va a
+05:40 
+
+05:40 capturar toda esa información que ya
+05:42 
+
+05:42 tiene y lo va a pasar a través de seis
+05:46 
+
+05:46 personas, seis perspectivas diferentes
+05:49 
+
+05:49 para decirte algo bien importante, si
+05:52 
+
+05:52 deberías estar perdiendo el tiempo con
+05:54 
+
+05:54 esta aplicación o no. Okay, al final de
+05:57 
+
+05:57 esto te va a dar un
+06:00 
+
+06:00 la perspectiva lo que cree que es eso
+06:02 
+
+06:02 con un número, una numeración que va del
+06:05 
+
+06:05 cer al 10, te va a decir basado en eso,
+06:09 
+
+06:09 hiring manner 25%, etcétera, te va a
+06:11 
+
+06:11 decir verde 7.5,
+06:13 
+
+06:13 amarillo de 5.5 a 7.4, menor de 5.5 va a
+06:18 
+
+06:18 ser eh rojo, te va a decir documentar y
+06:21 
+
+06:21 avanzar, no hacer más nada con esto,
+06:24 
+
+06:24 ¿okay? te va a dar un go o no go, un
+06:27 
+
+06:27 prompt para ver si quieres seguir eh
+06:30 
+
+06:30 para eh posteando este resumé. Okay. Si
+06:35 
+
+06:35 le dice go o no go, entonces va a las
+06:37 
+
+06:37 reglas del CB donde va a conseguir toda
+06:40 
+
+06:40 la información tuya, va a conseguir la
+06:41 
+
+06:41 información de la de la de la
+06:44 
+
+06:44 oportunidad, te lo va a consolidar todo
+06:46 
+
+06:46 y te va a crear el mejor resumado en ese
+06:50 
+
+06:50 en esa oportunidad que que tú tienes y
+06:52 
+
+06:52 las reglas que le estamos poniendo aquí.
+06:54 
+
+06:54 Lo más importante es el próximo prompt,
+06:57 
+
+06:57 que era donde yo me frustraba más, es
+06:60 
+
+06:60 que el prompt 6 va a sacar siete
+07:03 
+
+07:03 perspectivas para ver si ese resum
+07:08 
+
+07:08 está realmente correcto. Va a revisar lo
+07:12 
+
+07:12 que se hizo en las primeras cinco etapas
+07:15 
+
+07:15 de este de este sistema. Acuérdate que
+07:18 
+
+07:18 estamos creando el sistema. Después
+07:21 
+
+07:21 hacemos lo que ya hicimos en al
+07:23 
+
+07:23 principio, que es pasarle una
+07:25 
+
+07:25 oportunidad para que lo trabaje
+07:27 
+
+07:27 completo. ¿Okay? Aquí tienes las reglas
+07:29 
+
+07:29 de los siete eh panelistas, siete
+07:33 
+
+07:33 revisores para que verifiquen tu resumé
+07:35 
+
+07:35 a ver si si funciona o no. Eh, aquí en
+07:38 
+
+07:38 el PR prom 7 vamos a crear todos los e
+07:44 
+
+07:44 todas las eh, ¿cómo se llama? todos los
+07:49 
+
+07:49 eh entregables, te va a crear los PDF,
+07:51 
+
+07:51 el Word, te va a crear eh absolutamente
+07:54 
+
+07:54 todo lo que necesitas para poder
+07:57 
+
+07:57 solicitar el trabajo. Te lo va a crear,
+07:59 
+
+07:59 como te dije, PDF Word, eh MD file para
+08:03 
+
+08:03 que lo puedas leer en el futuro. lo va a
+08:04 
+
+08:04 poner todo dentro de un folder para esa
+08:07 
+
+08:07 aplicación y el polido final va a
+08:10 
+
+08:10 verificar que que todo esté correcto,
+08:12 
+
+08:12 que esté todo bien bonito y te va a
+08:14 
+
+08:14 decir, "Ay, perfecto, ejecuta." Okay,
+08:17 
+
+08:17 aquí empezamos construyendo el
+08:18 
+
+08:18 framework. E ocho prompts 30 minutos,
+08:21 
+
+08:21 cero código. No apliques a ciegas,
+08:24 
+
+08:24 primero entiende el tablero completo.
+08:27 
+
+08:27 Okay, aquí empezamos. Copy paste del
+08:29 
+
+08:29 prompt. Le das go, let's go, let's go. Y
+08:32 
+
+08:32 va a empezar a crear todo lo todo lo que
+08:34 
+
+08:34 necesita para hacer esto y toda la
+08:36 
+
+08:36 información que pone en el en el
+08:38 
+
+08:38 documento.
+08:41 
+
+08:41 La primera fase, investigar inteligencia
+08:43 
+
+08:43 profunda sobre la empresa, personas y
+08:45 
+
+08:45 rol. Te va a ir a buscar toda la
+08:46 
+
+08:46 información necesaria para ese rol para
+08:49 
+
+08:49 poder hacer una decisión correcta. Seis
+08:52 
+
+08:52 personas evalúan tu candidatura antes de
+08:54 
+
+08:54 que tú apliques, ¿okay? Seis personas
+08:57 
+
+08:57 evalúan tu candidatura antes de que tú
+08:59 
+
+08:59 apliques. Aquí tienes segundo prompt de
+09:03 
+
+09:03 nuevo, lo posteas en la en la página, le
+09:05 
+
+09:05 das send. Te va a crear todo el toda la
+09:07 
+
+09:07 información que necesitas.
+09:12 
+
+09:12 Verifica el trabajo que está haciendo.
+09:14 
+
+09:14 Eso es importante, framework de
+09:17 
+
+09:17 este
+09:19 
+
+09:19 sistema.
+09:22 
+
+09:22 Okay. Evaluar. No solo quiero este
+09:24 
+
+09:24 trabajo, sino seis perspectivas
+09:26 
+
+09:26 diferentes para ver si realmente es el
+09:28 
+
+09:28 trabajo que queremos hacer. ¿Okay?
+09:30 
+
+09:30 Siempre con el human in the loop,
+09:32 
+
+09:32 siempre vamos a utilizar que tú seas el
+09:34 
+
+09:34 que tomes la decisión de qué es lo que
+09:36 
+
+09:36 quieres hacer. ¿Okay? Y aquí tenemos en
+09:39 
+
+09:39 el prompt número tres, ¿okay? El próximo
+09:43 
+
+09:43 prompt resumé. Aquí te va a crear el
+09:45 
+
+09:45 resumé maestro.
+09:47 
+
+09:47 Este prompt te va a terminar, va a
+09:49 
+
+09:49 culminar en decirte si tú realmente
+09:51 
+
+09:51 quieres eh crear el resumé para este o
+09:54 
+
+09:54 no.
+09:56 
+
+09:56 Okay. Entonces, en el cuarto fase
+09:57 
+
+09:57 creamos el resumé. Aquí te va a crear la
+09:59 
+
+09:59 carta, te te va a crear el el resumé, te
+10:02 
+
+10:02 va a crear un dossier. Un dossier es
+10:04 
+
+10:04 toda la información que necesitas
+10:05 
+
+10:05 relevante para eh solicitar e inclusive
+10:09 
+
+10:09 para crear tu e entrevistas, para
+10:12 
+
+10:12 prepararte para la entrevista, aprender
+10:14 
+
+10:14 todo lo que puedas entender sobre la
+10:16 
+
+10:16 empresa.
+10:19 
+
+10:19 Vamos a pasar el resumé a través de
+10:20 
+
+10:20 siete revisores antes de dar el center.
+10:25 
+
+10:25 Estas son las reglas del resumé donde te
+10:26 
+
+10:26 va a crear toda la información de un
+10:29 
+
+10:29 solo prompt activa todo el pipeline de
+10:31 
+
+10:31 publicación a paquetes. El próximo
+10:34 
+
+10:34 prompt te va a ser, este es el prompt
+10:36 
+
+10:36 número seis
+10:39 
+
+10:39 que estábamos hablando,
+10:45 
+
+10:45 el prompt número siete que te va a crear
+10:47 
+
+10:47 todo el dossier, todas las cartas de
+10:49 
+
+10:49 resumé
+10:52 
+
+10:52 y el prompt número 8 eh, también que va
+10:55 
+
+10:55 a crearte toda la información que
+10:56 
+
+10:56 necesitas para hacer el pulido final de
+10:60 
+
+10:60 la de la página. ¿Qué hicimos?
+11:03 
+
+11:03 Eh,
+11:05 
+
+11:05 el framework eh de lo que va a estar
+11:08 
+
+11:08 haciendo, tres protocolos de
+11:09 
+
+11:09 investigación para buscar información eh
+11:12 
+
+11:12 sobre la compañía y todo lo relacionado
+11:13 
+
+11:13 a la solicitud. Luego si vas a hacerlo o
+11:17 
+
+11:17 no, tú le dices, tú le dejas saber. 10
+11:20 
+
+11:20 reglas para crear el CB. te lo va a
+11:22 
+
+11:22 crear completo, te lo va a poner bien
+11:24 
+
+11:24 bonito. Luego siete panelistas, siete
+11:27 
+
+11:27 revisores, luego la carta dosier
+11:29 
+
+11:29 tracker, te lo va a crear absolutamente
+11:31 
+
+11:31 todo y después lo va a revisar completo
+11:33 
+
+11:33 y te va a decir, aquí lo tienes. Espero
+11:35 
+
+11:35 que les haya gustado el video, espero
+11:36 
+
+11:36 que les funcione. Si tienen duda,
+11:38 
+
+11:38 pregunta, envíenme un mensaje, escriban
+11:41 
+
+11:41 un comentario abajo, voy a estar leyendo
+11:42 
+
+11:42 los comentarios. Y dónde pueden
+11:45 
+
+11:45 conseguir todos los documentos, está el
+11:47 
+
+11:47 link en el en la descripción. Saludos.
+11:50 
+
+11:50 Bye. Chao.

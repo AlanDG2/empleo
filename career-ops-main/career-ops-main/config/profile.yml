@@ -1,0 +1,76 @@
+# Career-Ops Profile Configuration — Alan David Gonzalez Guzman
+# Single source of truth for personal data across all modes.
+
+candidate:
+  full_name: "Alan David Gonzalez Guzman"
+  email: "alandgg97@gmail.com"
+  phone: "+57 321 758 5239"
+  location: "Colombia"
+  linkedin: "linkedin.com/in/alandg2"
+  portfolio_url: ""
+  github: ""
+
+target_roles:
+  # North Star roles — what you're optimizing for
+  primary:
+    - "QA Automation Engineer"
+    - "SDET (Software Development Engineer in Test)"
+    - "Test Automation Lead"
+  archetypes:
+    - name: "QA Automation Engineer / SDET"
+      level: "Mid-Senior"
+      fit: "primary"        # primary = dream role, secondary = good fit, adjacent = stretch
+    - name: "Test Automation Lead / QA Strategy"
+      level: "Mid-Senior"
+      fit: "primary"
+    - name: "AI-Augmented QA Engineer"
+      level: "Mid-Senior"
+      fit: "secondary"      # differentiator: uses Claude Code MCP / AI in the testing loop
+    - name: "QA Engineer (Functional + Automation)"
+      level: "Mid-Senior"
+      fit: "secondary"
+    - name: "API / Performance Test Engineer"
+      level: "Mid-Senior"
+      fit: "adjacent"
+
+narrative:
+  headline: "QA Automation Engineer especializado en E2E, API y testing aumentado con IA"
+  exit_story: "5 años automatizando testing en web, mobile y fintech. Ahora integro IA (Claude Code MCP) en el ciclo de pruebas para acelerar cobertura y mantenimiento, buscando roles remotos de QA Automation / SDET."
+  superpowers:
+    - "Automatización E2E y de API de extremo a extremo (Playwright, Cypress, RestAssured, Serenity BDD)"
+    - "Testing aumentado con IA: exploración automática de pantallas, validación de locators y mantenimiento auto-asistido con Claude Code MCP"
+    - "Validación profunda de datos (PostgreSQL/DynamoDB) y contratos API↔persistencia"
+    - "Diseño de frameworks mantenibles (POM, Screenplay) sin duplicación de código"
+  proof_points: []
+    # Añade aquí proyectos públicos/portfolio cuando los tengas:
+    # - name: "Framework de automatización X"
+    #   url: "https://github.com/..."
+    #   hero_metric: "Redujo el tiempo de regresión de 8h a 45min"
+
+compensation:
+  # Estimaciones iniciales — ajústalas con datos reales (Glassdoor CO, Torre, Levels.fyi).
+  target_range: "USD 35K-60K/año (remoto) | COP 8M-13M/mes (Colombia local)"
+  currency: "USD/COP"
+  minimum: "USD 28K/año | COP 6.5M/mes"   # número de retiro
+  location_flexibility: "Remoto preferente (LATAM). Colombia presencial/híbrido también."
+
+location:
+  country: "Colombia"
+  city: ""
+  timezone: "COT (UTC-5)"
+  visa_status: "No requiere patrocinio para roles remotos LATAM"
+  onsite_availability: "Colombia local presencial/híbrido posible"
+
+language:
+  # Inglés A2-B1: lee/escribe bien, NO sostiene conversación hablada todavía.
+  # Por eso el CV y los modos se mantienen en español por defecto.
+  modes_dir: "modes"          # default English modes for English JDs; ver _profile.md para política
+  spoken_english: "A2-B1 (limitado) — preferir equipos hispanohablantes o procesos sin entrevista hablada en inglés"
+  written_english: "B1 (suficiente para JDs, CVs y comunicación escrita)"
+
+cv:
+  output_format: "html"   # "html" (default) o "latex"
+
+# Auto-PDF threshold: solo genera el PDF del CV cuando el score >= este valor.
+# 3.0 por defecto. Lo subimos un poco para no gastar renders en matches flojos.
+auto_pdf_score_threshold: 3.5

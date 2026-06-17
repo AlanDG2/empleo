@@ -1,0 +1,150 @@
+# Portal Scanner Configuration — Alan (QA Automation, LATAM remoto + Colombia)
+# Used by /career-ops scan to discover new offers.
+#
+# Strategy levels: local parser → Playwright → HTTP JSON (api:) → WebSearch.
+# This config relies mainly on WebSearch search_queries (robust, no ATS slug needed).
+# Add verified companies under tracked_companies as you find ones that hire QA in LATAM.
+
+# -- Location filter --
+# LATAM remoto + Colombia. Bloquea roles atados a otra geografía presencial.
+location_filter:
+  always_allow:
+    - "Colombia"
+    - "Bogotá"
+    - "Bogota"
+    - "Medellín"
+    - "Medellin"
+    - "LATAM"
+    - "Latin America"
+    - "Latinoamérica"
+  allow:
+    - "Remote"
+    - "Remoto"
+    - "Colombia"
+    - "LATAM"
+    - "Latin America"
+    - "Latinoamérica"
+    - "Anywhere"
+    - "Worldwide"
+    - "Americas"
+  block:
+    - "India"
+    - "Bengaluru"
+    - "United Kingdom"
+    - "London"
+    - "Germany"
+    - "Berlin"
+    - "France"
+    - "Paris"
+    - "Singapore"
+    - "Japan"
+    - "Australia"
+    - "Türkiye"
+    - "Turkey"
+
+# -- Title filter --
+# Al menos 1 positivo debe coincidir y 0 negativos (case-insensitive).
+title_filter:
+  positive:
+    # -- QA / Testing (EN) --
+    - "QA"
+    - "Quality Assurance"
+    - "SDET"
+    - "Test Automation"
+    - "Automation Engineer"
+    - "Test Engineer"
+    - "Software Engineer in Test"
+    - "QA Automation"
+    - "QA Engineer"
+    - "Automation QA"
+    - "Test Analyst"
+    - "Quality Engineer"
+    - "Performance Test"
+    - "API Test"
+    - "Mobile QA"
+    # -- QA / Testing (ES) --
+    - "Calidad"
+    - "Aseguramiento de Calidad"
+    - "Automatización de Pruebas"
+    - "Ingeniero de Pruebas"
+    - "Analista QA"
+    - "Analista de Calidad"
+    - "Analista de Pruebas"
+    - "Tester"
+    - "Automatizador"
+  negative:
+    - "Intern"
+    - "Internship"
+    - "Practicante"
+    - "Pasante"
+    - "Aprendiz"
+    - "Manual Tester"      # quita roles 100% manuales sin automatización
+    - "Game Tester"
+    - "Hardware"
+    - "Embedded"
+    - "Firmware"
+  seniority_boost:
+    - "Senior"
+    - "Sr"
+    - "Ssr"
+    - "Semi Senior"
+    - "Lead"
+    - "Líder"
+    - "Staff"
+
+# -- Search queries (WebSearch) --
+# Bolsas LATAM + bolsas de remoto global, enfocadas en QA Automation / SDET.
+search_queries:
+  # -- LATAM / Colombia boards --
+  - name: GetOnBoard — QA Automation LATAM
+    query: 'site:getonbrd.com "QA" OR "Automation" OR "SDET" OR "Testing" remoto'
+    enabled: true
+
+  - name: Computrabajo — QA Automation Colombia
+    query: 'site:co.computrabajo.com "QA Automation" OR "Automatización de Pruebas" OR "SDET" OR "Ingeniero de Pruebas"'
+    enabled: true
+
+  - name: elempleo — QA / Automatización Colombia
+    query: 'site:elempleo.com "QA" OR "Automatización de Pruebas" OR "SDET" OR "Analista de Calidad" automatización'
+    enabled: true
+
+  - name: Torre — QA Automation remoto LATAM
+    query: 'site:torre.ai "QA Automation" OR "SDET" OR "Test Automation Engineer" remote LATAM'
+    enabled: true
+
+  - name: LinkedIn — QA Automation Colombia/LATAM
+    query: 'site:linkedin.com/jobs "QA Automation" OR "SDET" OR "Test Automation" Colombia OR LATAM OR remoto'
+    enabled: true
+
+  # -- Remote-global boards (filtra LATAM/Americas/Worldwide) --
+  - name: RemoteOK — QA / SDET
+    query: 'site:remoteok.com "QA Engineer" OR "QA Automation" OR "SDET" OR "Test Automation"'
+    enabled: true
+
+  - name: WeWorkRemotely — QA / Testing
+    query: 'site:weworkremotely.com "QA" OR "Quality Assurance" OR "SDET" OR "Test Automation"'
+    enabled: true
+
+  - name: Himalayas — QA Automation remote
+    query: 'site:himalayas.app "QA Automation" OR "SDET" OR "Test Automation Engineer" remote Americas OR LATAM'
+    enabled: true
+
+  - name: Working Nomads — QA / SDET
+    query: 'site:workingnomads.com "QA" OR "SDET" OR "Test Automation"'
+    enabled: true
+
+  # -- Stack-specific (tus herramientas) --
+  - name: Playwright / Cypress QA remoto
+    query: '"QA Automation" OR "SDET" ("Playwright" OR "Cypress" OR "Serenity BDD" OR "RestAssured") remote LATAM OR Colombia'
+    enabled: true
+
+  - name: Fintech QA LATAM
+    query: 'fintech "QA Automation" OR "SDET" OR "Automatización de Pruebas" remoto Colombia OR LATAM'
+    enabled: true
+
+# -- Tracked companies --
+# Vacío por ahora a propósito: añadiremos empresas con ATS verificado (Greenhouse/Lever/Ashby)
+# que contraten QA en LATAM/remoto, a medida que las identifiquemos en los scans.
+# Para evaluar una vacante puntual sin esperar al scan: pega su URL en data/pipeline.md
+# y corre /career-ops pipeline (usa Playwright/WebFetch).
+tracked_companies: []

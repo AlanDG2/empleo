@@ -1,0 +1,871 @@
+00:00 Most people are struggling to get job
+00:02 
+
+00:02 calls, but they don't realize there is a
+00:04 
+
+00:04 new AI tool that can completely change
+00:06 
+
+00:06 that and it's called Claude AI.
+00:09 
+
+00:09 If you use it in the right way, it can
+00:11 
+
+00:11 fix your resume, it can optimize your
+00:13 
+
+00:13 LinkedIn profile, and even tell you why
+00:15 
+
+00:15 you are not getting shortlisted. So, let
+00:18 
+
+00:18 me show you how you can use it for your
+00:20 
+
+00:20 job search. So, before moving ahead, I
+00:22 
+
+00:22 would like to give you a brief overview
+00:24 
+
+00:24 about what exactly is Claude AI. So,
+00:26 
+
+00:26 Claude AI is an AI tool similar to
+00:29 
+
+00:29 ChatGPT, but very powerful when it comes
+00:32 
+
+00:32 to analyzing the content, writing, and
+00:34 
+
+00:34 giving structured feedback. And instead
+00:36 
+
+00:36 of using it casually, you can use it
+00:38 
+
+00:38 like a career coach plus recruiter. The
+00:40 
+
+00:40 most important thing which you should
+00:42 
+
+00:42 remember while using Claude AI is that
+00:44 
+
+00:44 you should pass the appropriate prompt.
+00:47 
+
+00:47 Here's what most of the people do. They
+00:49 
+
+00:49 will simply open Claude AI and type like
+00:51 
+
+00:51 create my resume or write my LinkedIn
+00:53 
+
+00:53 summary, and that's it.
+00:55 
+
+00:55 But, that's the wrong way to use it. You
+00:57 
+
+00:57 are treating it like a basic tool.
+00:59 
+
+00:59 Instead of that, you should use it like
+01:00 
+
+01:00 a recruiter who is going to review your
+01:02 
+
+01:02 profile. So, don't worry, guys. I have
+01:04 
+
+01:04 made this super simple. I have already
+01:07 
+
+01:07 written the prompt for you. Just use it
+01:09 
+
+01:09 directly. So, this prompt will cover the
+01:11 
+
+01:11 complete LinkedIn profile analysis. It
+01:13 
+
+01:13 will check the mistake detection, resume
+01:15 
+
+01:15 creation, which is going to be the
+01:17 
+
+01:17 complete ATS-friendly, keyword
+01:19 
+
+01:19 optimization, skills and project
+01:21 
+
+01:21 suggestions, recruiter feedback, and 30
+01:23 
+
+01:23 days improvement plan.
+01:25 
+
+01:25 So, let's move ahead. Now, I will show
+01:27 
+
+01:27 you how I have optimized my own profile
+01:29 
+
+01:29 using Claude AI. Uh so, guys, uh this is
+01:32 
+
+01:32 my LinkedIn profile, right? Uh
+01:35 
+
+01:35 And I have already installed Claude
+01:36 
+
+01:36 extension on my Chrome browser. You can
+01:39 
+
+01:39 see this. If you are not aware how to
+01:41 
+
+01:41 install Chrome uh Claude extension,
+01:43 
+
+01:43 right? So, just ping into the comment
+01:45 
+
+01:45 section. I will share the steps as well.
+01:47 
+
+01:47 Right? So, what I am going to do now is
+01:49 
+
+01:49 uh since I have already installed this
+01:51 
+
+01:51 extension, I'm just going to click on
+01:53 
+
+01:53 this extension, right? So, uh as we
+01:56 
+
+01:56 discussed earlier, I will be sharing the
+01:58 
+
+01:58 exact prompt uh with you as well. And I
+02:00 
+
+02:00 will put it on Claude, and we will see
+02:02 
+
+02:02 what uh kind of uh results we get. Now,
+02:05 
+
+02:05 this is my profile. So, uh purposefully
+02:07 
+
+02:07 I have kept uh some stuff blank as well.
+02:10 
+
+02:10 I have not written some information in
+02:11 
+
+02:11 some of the section just to test if uh
+02:13 
+
+02:13 you know, we are getting the accurate uh
+02:15 
+
+02:15 results or not. Okay, so, this is uh
+02:18 
+
+02:18 the prompt which I'm going to paste. Uh
+02:21 
+
+02:21 what uh this Claude uh does is, you
+02:23 
+
+02:23 know, it will be first sharing the
+02:25 
+
+02:25 complete end-to-end plan with us, like
+02:27 
+
+02:27 what kind of approach uh Claude is going
+02:29 
+
+02:29 to follow. Right? So, this is the
+02:30 
+
+02:30 approach uh they have shared with us.
+02:32 
+
+02:32 It's going to read the complete LinkedIn
+02:34 
+
+02:34 profile of mine.
+02:35 
+
+02:35 It will be doing the complete analysis.
+02:37 
+
+02:37 Then, it will generate the analysis
+02:38 
+
+02:38 results, kind of mistakes, gaps, how I
+02:41 
+
+02:41 can optimize my resume. It will build a
+02:43 
+
+02:43 resume as well. Right? So, we have to
+02:44 
+
+02:44 approve it manually. So, I will click on
+02:46 
+
+02:46 approve.
+02:47 
+
+02:47 So, once I click on this, you know, it
+02:49 
+
+02:49 will start uh
+02:51 
+
+02:51 doing the analysis of my complete
+02:52 
+
+02:52 LinkedIn profile.
+02:54 
+
+02:54 Okay, so, in back end, it has started
+02:56 
+
+02:56 going through the uh individual section.
+02:57 
+
+02:57 You know, it will see automatically my
+02:59 
+
+02:59 profiles are moving. Right? It's
+03:00 
+
+03:00 scrolling down, and it's going through
+03:02 
+
+03:02 the complete details which I have added
+03:04 
+
+03:04 in my LinkedIn profile. In back end, it
+03:06 
+
+03:06 takes the screenshot. It's It's going to
+03:08 
+
+03:08 go through all the details over there,
+03:10 
+
+03:10 right? What we have written and what
+03:11 
+
+03:11 not. See, it's happening uh by its own.
+03:13 
+
+03:13 It's going to scroll down my LinkedIn
+03:15 
+
+03:15 profile, and it's taking the data from
+03:17 
+
+03:17 here.
+03:18 
+
+03:18 So, it takes some time. It's going to
+03:19 
+
+03:19 take at least 2 to 3 minutes, right? So,
+03:21 
+
+03:21 I'm going to pause this video, right?
+03:23 
+
+03:23 And we will see uh what uh results we
+03:26 
+
+03:26 are getting.
+03:27 
+
+03:27 Okay. So, it has started uh giving us
+03:30 
+
+03:30 the detailed analysis, right? It's still
+03:31 
+
+03:31 in progress, but whatever prompt we have
+03:33 
+
+03:33 given, it has started giving us the
+03:35 
+
+03:35 detailed analysis. So, the first thing
+03:36 
+
+03:36 which we told Claude AI is to do the
+03:38 
+
+03:38 profile analysis, right? It has gathered
+03:41 
+
+03:41 all the information like what kind of
+03:42 
+
+03:42 work I'm doing right now. Okay. Uh then
+03:45 
+
+03:45 what kind of role I was doing in my
+03:47 
+
+03:47 previous company. Uh so, all the
+03:48 
+
+03:48 education-related details,
+03:50 
+
+03:50 certifications, followers, right? And
+03:52 
+
+03:52 recommendations. So, all this stuff it
+03:54 
+
+03:54 has it has gathered, right? Then, the
+03:56 
+
+03:56 next step was uh we told Claude AI to
+03:58 
+
+03:58 check what kind of mistakes I have done
+04:00 
+
+04:00 till now in my LinkedIn profile and what
+04:02 
+
+04:02 are the gaps, right? And it's going to
+04:04 
+
+04:04 be brutally honest uh with us. Okay. So,
+04:07 
+
+04:07 it has shared the suggestions like, you
+04:09 
+
+04:09 know, it reads like a resume header, not
+04:11 
+
+04:11 a value statement. So, it has told me to
+04:12 
+
+04:12 do some kind of changes in the headline
+04:14 
+
+04:14 itself. Right? Certifications in the
+04:16 
+
+04:16 headline are okay, but they eat up space
+04:18 
+
+04:18 that could communicate value. So, it's
+04:21 
+
+04:21 telling me to remove that and add some
+04:23 
+
+04:23 valuable data over there, right? Zero
+04:25 
+
+04:25 mention of what you actually do or the
+04:27 
+
+04:27 impact you create. A recruiter scanning
+04:28 
+
+04:28 50 profiles in 5 minutes won't stop you,
+04:31 
+
+04:31 right?
+04:31 
+
+04:31 So, it has given us the suggestion uh
+04:34 
+
+04:34 what is the missing part, the
+04:35 
+
+04:35 specialization signal, cybersecurity
+04:38 
+
+04:38 infra, fintech, what kind of domain in
+04:39 
+
+04:39 which you are working right now, you
+04:40 
+
+04:40 should add that. So, these are the
+04:42 
+
+04:42 suggestions which Claude AI has given to
+04:44 
+
+04:44 add in the headline. Then, in the
+04:46 
+
+04:46 section about section, it has told us to
+04:48 
+
+04:48 add about what kind of uh experience we
+04:50 
+
+04:50 have, right? Uh what kind of skill sets
+04:53 
+
+04:53 we have, right? There should be no
+04:54 
+
+04:54 storytelling, no personality, or no
+04:56 
+
+04:56 differentiation, right? So, no mention
+04:58 
+
+04:58 of your current contact context in
+05:00 
+
+05:00 CrowdStrike, right? So, as I said
+05:02 
+
+05:02 earlier, I have kept this empty. I have
+05:04 
+
+05:04 not added anything in the CrowdStrike
+05:05 
+
+05:05 section like what kind of work I'm doing
+05:07 
+
+05:07 uh over there. Okay, so, it's telling me
+05:09 
+
+05:09 to add these stuff, uh what kind of
+05:11 
+
+05:11 stuff I'm doing there.
+05:12 
+
+05:12 Okay. So, same goes with the experience
+05:14 
+
+05:14 section. It has told me what data I can
+05:16 
+
+05:16 fill actually in this.
+05:18 
+
+05:18 Uh it has also given me the suggestion
+05:19 
+
+05:19 what you can add uh in my previous
+05:21 
+
+05:21 company section, too.
+05:23 
+
+05:23 Okay. Then, the skills, only three to
+05:25 
+
+05:25 four skills are shown prominently. The
+05:27 
+
+05:27 rest are buried under show all. So, I
+05:29 
+
+05:29 should not do that, right? So, these are
+05:31 
+
+05:31 the suggestions. So, I should add these
+05:32 
+
+05:32 skills in my LinkedIn profile. So,
+05:34 
+
+05:34 whenever the recruiter is going to
+05:35 
+
+05:35 search uh for the profiles with the
+05:37 
+
+05:37 specific skills, then my profile will be
+05:39 
+
+05:39 highlighted to recruiter, right?
+05:41 
+
+05:41 Uh structural and branding gaps, no
+05:43 
+
+05:43 project section, okay? No publications
+05:45 
+
+05:45 or uh articles.
+05:47 
+
+05:47 Okay, education part, uh you should add
+05:49 
+
+05:49 in brief what kind of course I have uh
+05:51 
+
+05:51 studied.
+05:52 
+
+05:52 Banner image is generic, right? So, it's
+05:55 
+
+05:55 telling me to add the proper images as
+05:57 
+
+05:57 well.
+05:58 
+
+05:58 Then, the ATS performance issue, you
+05:60 
+
+05:60 know, it's it's telling me 68 search
+06:02 
+
+06:02 appearances per week is low, right? So,
+06:04 
+
+06:04 it's telling me to be updated, right?
+06:06 
+
+06:06 It's telling me to add some high-value
+06:08 
+
+06:08 ATS uh keywords, and it has, you know,
+06:10 
+
+06:10 searched the keywords like reliability
+06:12 
+
+06:12 engineer, platform engineer, FinOps,
+06:13 
+
+06:13 DevSecOps. I should add this.
+06:15 
+
+06:15 >> [snorts]
+06:16 
+
+06:16 >> Okay. And then, uh optimization of my
+06:18 
+
+06:18 profile, it has given me the suggestions
+06:19 
+
+06:19 as well what I should add in my
+06:20 
+
+06:20 headlines, impact, keywords, okay? And
+06:23 
+
+06:23 then finally, it it has rewritten all
+06:25 
+
+06:25 the about section. Okay, so, it has
+06:27 
+
+06:27 written everything for me. I can use it
+06:29 
+
+06:29 as it is, and I can paste Right? So,
+06:31 
+
+06:31 see, guys, it's making our job very
+06:33 
+
+06:33 easy.
+06:34 
+
+06:34 Okay. So, it has written everything for
+06:35 
+
+06:35 me. It has rewritten experience bullet
+06:37 
+
+06:37 points as well. I can copy paste as it
+06:39 
+
+06:39 is and update it in my LinkedIn profile,
+06:41 
+
+06:41 right? Then, this keyword same keywords
+06:43 
+
+06:43 you can also update in your Naukri
+06:44 
+
+06:44 portal, too. Okay, you can use this uh
+06:46 
+
+06:46 keywords as it is.
+06:48 
+
+06:48 Then, uh as I told Claude AI to prepare
+06:51 
+
+06:51 the resume for me, it has created the
+06:53 
+
+06:53 complete resume as well. Okay, I can
+06:55 
+
+06:55 copy paste it uh it as it is, and I can
+06:57 
+
+06:57 have my resume,
+06:58 
+
+06:58 right? And then finally, recruiter
+07:01 
+
+07:01 perspective, like I I told Claude AI to,
+07:04 
+
+07:04 you know, behave like a senior
+07:05 
+
+07:05 recruiter. So, would I get shortlisted?
+07:08 
+
+07:08 So, you know, what Claude AI is saying
+07:09 
+
+07:09 is conditionally yes, but you are
+07:11 
+
+07:11 leaving a lot on the table.
+07:13 
+
+07:13 So, you know, it has shared the honest
+07:14 
+
+07:14 feedback like what I should do, right?
+07:17 
+
+07:17 What stops me from instantly
+07:18 
+
+07:18 shortlisting. It has given me all the
+07:20 
+
+07:20 suggestion. Okay. And guys, it has given
+07:23 
+
+07:23 me what kind of salary I should expect
+07:25 
+
+07:25 right now in the market. Okay, so, it
+07:27 
+
+07:27 has shared the expected salary range if
+07:29 
+
+07:29 I'm looking for job in Pune, Bangalore,
+07:31 
+
+07:31 right? If I'm going to look out for a
+07:32 
+
+07:32 job outside India, right? So, this could
+07:34 
+
+07:34 be the CTC I should expect. So,
+07:36 
+
+07:36 everything I'm getting from this uh
+07:38 
+
+07:38 prompt itself.
+07:39 
+
+07:39 Right? And then finally, it is giving us
+07:41 
+
+07:41 the road map uh how I can improve
+07:43 
+
+07:43 myself. So, it is giving us 30-day
+07:44 
+
+07:44 improvement road map, right? So, what
+07:46 
+
+07:46 you can do in week one, week two, week
+07:48 
+
+07:48 three, right? Week four, and that's it.
+07:51 
+
+07:51 So, if you follow this strategy, it's
+07:52 
+
+07:52 going to help us to build a strong
+07:54 
+
+07:54 LinkedIn profile plus resume as well.
+07:57 
+
+07:57 Right? So, you know, this is how it has
+07:59 
+
+07:59 given us the general Okay. So, this will
+08:02 
+
+08:02 help us to build our profile uh you
+08:05 
+
+08:05 know, uh very strongly. Along with this,
+08:07 
+
+08:07 we will have the uh resume ready with us
+08:09 
+
+08:09 with appropriate keywords,
+08:11 
+
+08:11 uh ATS-friendly resume as well, right?
+08:13 
+
+08:13 So, this is going to be very helpful for
+08:15 
+
+08:15 us.
+08:16 
+
+08:16 Now, once your profile is ready, your
+08:18 
+
+08:18 LinkedIn is optimized, and your resume
+08:19 
+
+08:19 is ATS-friendly, the next step is the
+08:21 
+
+08:21 job search. And this is where you can
+08:23 
+
+08:23 again use Claude AI in a very powerful
+08:25 
+
+08:25 way.
+08:26 
+
+08:26 Instead of randomly applying for jobs,
+08:27 
+
+08:27 you can actually make it work like a job
+08:29 
+
+08:29 hunting machine. And here's what you
+08:31 
+
+08:31 need to do. Take your resume, upload it
+08:33 
+
+08:33 on Claude AI, and use this prompt.
+08:36 
+
+08:36 I will also put this prompt in the
+08:38 
+
+08:38 description section. You can directly
+08:40 
+
+08:40 use it from there. What this prompt will
+08:42 
+
+08:42 do is, it will analyze your resume in
+08:44 
+
+08:44 depth, identify the best roles you
+08:46 
+
+08:46 should target, especially if you are
+08:48 
+
+08:48 fresher or entry level. It will find
+08:50 
+
+08:50 real companies that are currently
+08:51 
+
+08:51 hiring, and it will give you a direct
+08:53 
+
+08:53 application links.
+08:55 
+
+08:55 And not just that, guys,
+08:57 
+
+08:57 it will also match each job with your
+08:58 
+
+08:58 profile, give you a fit score out of
+09:01 
+
+09:01 100, and organize every time into high
+09:03 
+
+09:03 probability roles, medium probability
+09:05 
+
+09:05 roles, and stretch roles. If you are not
+09:07 
+
+09:07 getting job calls, don't just apply
+09:10 
+
+09:10 more. Fix your profile first. Use Claude
+09:12 
+
+09:12 AI in the right way, and you will start
+09:14 
+
+09:14 seeing the results.
+09:16 
+
+09:16 If this helped you, like the video and
+09:18 
+
+09:18 share with someone who needs this.
+09:20 
+
+09:20 Your job search doesn't need more
+09:22 
+
+09:22 effort, guys. It needs the right
+09:24 
+
+09:24 strategy.

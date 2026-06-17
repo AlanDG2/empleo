@@ -1,0 +1,448 @@
+00:00 Hey, in this video I'm going to build an AI system that allows me to apply to thousands of jobs just within a matter
+00:06 of minutes. It starts by pulling in a resume, then scraping the different jobs that we want from LinkedIn, checking if
+00:13 they're relevant, then making a tailored resume for each job based on what we do before adding it to our tracking
+00:18 database. Now, in case it's your first time here, my name is Mikuel and over the past 12 months, I've personally
+00:23 helped over 40 businesses implement these sort of AI solutions and taught over 20,000 people in the process. all
+00:29 starting with zero technical knowledge. So, I'm going to build a whole system step by step, show you all the detours and the mistakes I make along the way,
+00:36 so you get to see what an actual real development process of an actual project looks like. With that being said, let's
+00:42 dive in. All right, so this right here is the full system. I'm going to run this right here so you get to see exactly how it works. The first step is
+00:48 actually getting a resume, which is in a Google document right here, which is my current resume. Then what we do is we actually go to Apify, which is a
+00:54 platform to scrape jobs using LinkedIn. So we go inside LinkedIn, we take out
+00:59 all the jobs for a specific search. So we search for sales reps in the United States and it scrapes all the jobs. So
+01:05 about 100 uh for that search. As you can see here that now it's crawling. So crawling just means that it's going
+01:11 inside the actual platform LinkedIn um to get the jobs. It got about 47 so far. All right. Now that this is finished, it
+01:17 then loops over five different rums at once. It then checks the relevance of that job to say, "Hey, is it relevant to
+01:24 what we do?" If it's relevant, then he goes to the next step, which is a pretty sick step. Um, that basically customizes
+01:30 a resume. Now, ré again is just a place where you basically put, hey, I worked here, I worked there, so you can apply for a job, and they know exactly what
+01:36 you did. And so, what this does is that it looks at the description of the job. It looks at your current resume, and it
+01:41 makes a new resume to match that job. And so, that's what this AI does. Number four, before adding it to a Google
+01:48 document, which is where we're going to make all the CVs, then it adds a ré text in a way where it's actually formatted,
+01:53 right? Then it makes the link of the actual resume public before adding it to our jobs tracker database here with the
+01:59 job post link, job title, seniority level posted at company name, company website, salary, which sometimes most
+02:07 times it doesn't show up, but sometimes it does. uh the description of the actual job, the amount of applicants that applied, the resume URL, which is
+02:14 the URL of the resume that it made based on the actual job that we're applying for, this right here, and then the
+02:19 actual application URL, which some jobs it doesn't show up, but for most it does, and I can go here and take the
+02:25 resume that I made, and then actually apply to the job right here, attach the resume, and so on. And so that there is
+02:31 the full system step by step. Now, as always, I'm going to build this from scratch, show you everything that I do
+02:36 step by step, so you can eventually build it with me. All right, so we're going to start from scratch right here.
+02:41 And as always, guys, when you build something, an automation or an AI system, you don't actually start building here, but you go to your
+02:48 platform, Miro, in this case, we start mapping everything out. So,
+02:53 uh, job application [Music] AI system.
+03:01 Let's put this here and make this yellow and then bold. Cool. And by the way, what I'm doing right now is something
+03:07 that you should always be doing before you're mapping any sort of project out because it allows you to see it as a
+03:12 plan of action and then you can build it. It's so much easier doing it this way uh rather than just going to the actual platform and start building it.
+03:18 So, okay. So, every automation that we build uh whether that's an AI agent, a workflow, it doesn't really matter, has
+03:24 an input. So input not input and has an output.
+03:31 Okay. Now between the input and the output there are a series of steps. Correct. This one thing that comes in
+03:37 and this one thing that comes out. Now the input in this case yeah would be the search. So LinkedIn jobs
+03:45 search URL. So let me show you what I mean. If I go to LinkedIn I can go to jobs
+03:52 right here. And if I go look at so SDR SDR is just a sales rep person who calls
+03:57 call calls in Italy on the top right here this is the job search URL and so
+04:03 what we're doing here is based on this job search URL the system will go and scrape this all of this this all of this
+04:09 and so on for each exact job posting that we can then use to then apply and so the input in this case would be the
+04:16 LinkedIn job search URL and the output would be a database and again When I say
+04:22 database, I just mean a Google sheet, right? It's just a fancy way to say it. Um, so database with all jobs and resume
+04:31 for that job. Okay, so between here and here there are different steps. So let's
+04:36 map them out. Um, LinkedIn job search URL. Then what we want to do is we want to send it to a scraper. So actually
+04:44 extract yeah scrape jobs from the URL and scrape just means we go
+04:52 inside the actual platform here and we start scraping extracting all the information like this I can just copy
+04:58 this and extract it and then actually before this here and then what we would do is you would
+05:05 have your resume so get your current so get our current resume
+05:16 and then feed this into AI. AI to check whether job
+05:24 is relevant. I think that's how you spell it. No, never mind. Okay. And then if it's
+05:30 relevant, obviously I'm going to push this a bit back here. And then if the job is relevant, then what we do is we
+05:36 write customized resume.
+05:41 And here in the middle we'll do the relevant. Boom.
+05:48 And then write customized resume. And then we want to add the using AI. So AI
+05:54 writes customize resume. And then we add this. So add
+05:60 resume to Google doc. And then finally we have this right a
+06:06 database with all the jobs and resumes for that job. Cool. I think this is a pretty pretty
+06:12 easy build. Maybe not easy, but you get to see exactly a lot of fundamentals when it comes to automation, putting different softwarees together, seeing
+06:18 how it works, seeing why we do it the way we do it. Um, and you'll see exactly how it works. So, without further ado,
+06:23 let's get straight into it. Um, LinkedIn job search URL in NAN right here. The first step is a trigger, right? A
+06:29 trigger is a thing that starts the automation. Now, in this case, I'm going to set a manual trigger, which means that I get to manually start the
+06:35 automation. So as I mentioned before the first step is going inside LinkedIn getting the URL and then scraping it.
+06:41 Now the thing is there's no step of going inside LinkedIn itself to get the URL. We just manually go inside. We just
+06:48 go inside ourselves, copy this and then we use it for the next step and I'll show you exactly what to do. Uh but the
+06:53 first step is actually adding the requirements. So SDR in the US uh experience level, let's do entry level
+07:01 company, that's fine. Remote, yeah, remote is fine. And now we have 410 results of SDRs in
+07:10 the US which are remote. And so if I go back here, the first step is actually using a platform called Apify. And if
+07:16 you've never heard of API, stop this video, watch this video up here. Um, but if I go here to Apify, api.com, this is
+07:24 a place sort of like the Amazon for scrapers, right? It's a place where we get to use different scrapers. And a
+07:29 scraper is just something a piece of code that someone built, god knows who, um, that allows us to be able to go
+07:35 inside a platform like Instagram or LinkedIn or Facebook or Amazon and so on to extract information to then use it
+07:41 for automations. All you have to do now is make your account, go to console, and if you go to Apify store now, we can
+07:48 look for the LinkedIn jobs scraper. So it's sort of like we're looking for
+07:53 Amazon product. This is the Amazon product, uh, LinkedIn job scraper. And now we're introduced to this page. Now I
+07:60 already know that I'm going to use this one right here. But the way to know is really just to look at the number of people that have used it and the amount
+08:06 of stars. So in this case, this has almost double the amount of people that used it, but this one has higher stars.
+08:12 If I go inside here real quick, let me see this. I can see that this is 29.99. So $30 a
+08:20 month plus usage. So you have to subscribe to this, pay this monthly, and then use it. Whilst this one right here,
+08:27 because obviously each product has different way of pricing things, this is just $1 for a,000 results. And so if you
+08:33 scrape a,000 jobs, you only have to pay $1. Now, the good thing about APFI is that right here on the bottom, you see,
+08:39 we actually get on a free plan $5 for free, right? And so with $5, you can
+08:44 scrape about 5,000 jobs every month. And the next month, it uh reintroduces it, which is great because 5,000 jobs is
+08:51 more than enough. I don't think a normal human would apply even to a thousand jobs only if they really want the job.
+08:57 But right here is the scraper that we're going to use. So really the only thing that we have to do here is actually start. So test this and as you can see
+09:04 the input the only input that it needs the input is like the thing that goes inside the scraper saying hey here's a link of the actual job search URL
+09:11 and turn the link into a list of jobs. Um now I think to explain that this so
+09:16 the input is this and then the output be scraper goes inside LinkedIn and pulls
+09:25 in job one and everything about job one then job two everything about job two
+09:33 job three everything about job three XYZ right for like 100 jobs and so with
+09:39 these jobs then we can go to the next step right of getting the current resume seeing if the is even a good fit for us
+09:45 and then later on. So cool. So we have this and let's actually paste the SDR um
+09:51 URL. So copy this and you can paste it here. Let me zoom out. And now it's
+09:58 asking us to scrape company details. This is optional. Yes, we do because now we know the company website, company
+10:03 name, company description, all that stuff which is great. And then number of jobs needed. So this is saying, hey, how
+10:09 many jobs do you want to extract from the actual uh URL? Now you can't do less
+10:14 than 100. Let's just do 100. And let's save and start. So if I press save and
+10:20 start, what this will now do is going to start to run running the actor. Which means that now the actor itself, and this might look complicated if it's the
+10:26 first time that you look at this, uh even if it's not the first time you look at this, but just know that now the actual thing is going inside 25 jobs. So
+10:33 it's going inside here and it's starting to pull all the text from here, the company, all that stuff that it needs to do over 100 applicants. So, this is the
+10:39 amount of applicants, uh, the time, the location, the name of the actual
+10:45 company, the name of the role, all that stuff that we need. And then it's going to give it to us on here. Okay. Now, for
+10:52 the sake of time, I'm not going to wait. Never mind. I'm going to wait and see you when it's finished. As you can see,
+10:57 this now finished. I know this because it says succeeded script request, number of records, and I paid a total of 0.101,
+11:05 which is insane. And it took about a minute and 20 seconds, right? In the output here, if you want to look at it as a normal person, you'll be able to
+11:12 see the apply URL, which isn't for everyone. So, this is going to be a filter that we have to put saying, hey, only go forward if we have an apply URL,
+11:19 a URL to apply. And then benefits. Okay. Company description,
+11:24 company LinkedIn URL. If I go here, I can see the company LinkedIn URL. Cool.
+11:30 company logo, company name, website, uh description, HTML, description text,
+11:35 fulltime ID, industry, input URL. Yeah. Okay, cool. And a bunch more other
+11:41 stuff. Amazing. So now what we have to do is not use this manually. What we have to do now is connect API to any 10.
+11:48 So in our automation, we can give it URL. It can script everything and then give us the results. All right. All right. So before we go to aify, let's
+11:54 put it edit fields node to add the variable which is LinkedIn
+11:60 search URL and the value. Let's just put this value here. The reason why we do this over just adding it to the actual
+12:06 node of API is because I want to store it somewhere. And if I want to change it, I can just go back here and just
+12:12 change it here. Right. All right. Once we have this, let's name this job search URL. And the next step would be Apify.
+12:19 So, if I go to Apify here, I can see that I have a ton of stuff.
+12:24 Let me move my face so you can actually see it. Um, but right here, I can see that I
+12:31 have run an actor, run an actor and get data set, scrape, single URL, get last run. Just know that you don't actually
+12:36 need to know most of this or pretty much any of this. Uh, the only thing you have to know how to use is run an actor. Now,
+12:43 if you had asked me this question about a week ago before they updated the node, I would have told you to use just this.
+12:49 But we're going to use run an actor and get data set. Now, the reason why we're using this over this is because previously Apify, they had a system so
+12:55 that you had to use run an actor which basically sends the information to API and says, "Okay, here's a URL. Here's
+13:00 the input. Go and scrape it, right? Go and extract the information." When it's finished, it actually doesn't give me
+13:06 the actual data. It gives me a code, which is the data set ID. And then we would have to use this right here, get
+13:11 data set items to be able to then extract the actual data. Right? So two steps. Whilst in here, I give it the URL
+13:18 and it gives me the actual output without us having to use two different steps. Now, if you never actually use API in your automations, then you don't
+13:25 really know what I'm talking about fully. Um, but any other video that I talk about API, I talk about this concept, which makes it much easier for
+13:31 us to then build with API because you only have to use one step. So run an actor and get data set right here. And all I have to do here is connect our
+13:37 account to NN. So right here, OOTH 2, I can actually name this with my account.
+13:44 Mik connection. Connect my account. And they made it actually a lot easier for us to do it
+13:49 cuz previously you needed an API key. So that's fine. Cool. And now the resource
+13:55 will be actor because that is the thing that we're using. The operation which is what is the action that we're taking.
+14:01 The actor source will be recently used actors. the actor will be the LinkedIn job scraper. Now, if you don't see this
+14:07 here, it's because you haven't run it on the actual platform. So, you have to go here and actually run this. Let me go
+14:13 back to Yeah, you have to run this because then it's recognized as an actual scraper that you used in the
+14:19 platform. And so, then you'll be able to see it here. And now it's asking us for the input JSON. Now, one of the most important things about API to understand
+14:25 when it comes to automations is that you can use API manually within the actual platform like we did here and use the
+14:32 results that we got here or you can use it within our automations and in that case we can use this JSON. So the JSON
+14:40 is basically like the manual thing. The only difference is that we can feed this. I can just copy this
+14:46 in here. So let me delete this and paste this here. And this is now the input, right? The input is how many jobs do you
+14:54 want to scrape? Do you want to scrape the company details as well? Yes, which is true. And then what is the URL? So
+14:60 what is the LinkedIn job search URL? Now, as we mentioned before, if I execute the previous steps, this is the
+15:05 LinkedIn search URL. Oh god, I think I ran this. Yeah, now it's running. Let me
+15:11 just stop this real quick. Yeah, let me just stop this. Cool. But all I wanted to show you here is the fact that uh we
+15:17 can now in the URL section delete this because it can't be fixed every single
+15:22 time and drag this across right here. I don't know why it didn't put it
+15:28 wherever I wanted but just put it here. So now we're giving it the input. So 100 results script the company yes and the
+15:36 URL. And so now if we change this here, it then changes what goes inside API,
+15:42 what goes inside the the actual request to the scraper saying, "Hey, can you go out and scrape this?" So I'm going to rename this to uh scrape jobs
+15:52 rename. And now I'm going to run this from the start. And if I go to Apify, I should be able to see if I go to run
+15:59 that is now running. Now, typically we don't actually go into the platform. We don't really go here cuz this looks a
+16:04 bit complex. There's a ton of different words, code, all that stuff that we don't want to see. Uh, but I just go here to make sure that it is running
+16:11 when it's testing. But when you're setting a live for a client, you obviously don't go here because uh then
+16:16 you would have to go here every single time, which is not actually realistic. Cool. So, we're just going to wait for
+16:21 the actual thing to finish. And then right here, we should be able to see the whole output. All right. So, this just
+16:27 finished. And if I go here, I should be able to see uh the results. If I go to schema, I can now see that we have 100
+16:33 items which is 100 jobs and I get the ID, the tracking ID, the ref ID, the
+16:38 link to the actual job post. If I go here, I can see that this is a link to
+16:43 the job post that the company made, which is one of these I assume. Then I
+16:48 have the title, the company name, company LinkedIn URL, company logo, location, salary, posted app, benefits,
+16:55 description, HTML, applicants count, apply URL, salary, description text, all
+16:60 bunch of stuff that we want to know about the actual, uh, job, which is great. Now, one thing I didn't do in the
+17:05 actual workflow that I showed you at the start when I built it, uh, is filter out the ones that don't have an apply URL.
+17:12 So apply URL is basically a link that we use to apply. Actually, now that I think of it, we could still use them because
+17:19 even though we might not get the apply link URL from the actual job. So, right
+17:25 here, for example, we don't have the apply URL, but I assume that if I go here to the actual job, I can easily
+17:31 apply. Yeah. Yeah. So, that's not to filter them out. Cool. All right. So, now that we have this, let's go back to
+17:36 Miro and let's put this to green. Let's put this to green.
+17:42 The next step is now getting our current resume to then give it to AI to check whether the description and the resume
+17:48 fits together and it's relevant. So in order to do that we have to make a resume. Now I already made it on Google Docs and in the template that I'm going
+17:53 to give you at the end of the video. I'm going to give you this as well. So you also get access to this. And all it is is basically a Google document which you
+17:60 can make literally by docs.u Google document and then basically just pasting
+18:05 the thing here right just information about you obviously with formatting and so on that I made. Uh but I'm just going
+18:11 to use this as an example. And we have the education, the experience, data analyst, and deals analyst. Let's put
+18:18 data, university projects, activities, technical skills. Now, this is not my resume actually in case you're
+18:24 wondering, but it's one that we can use as an example when we are applying. All right. So, now that we have this, we can
+18:31 go here and let me just pin this and this as well. So, pinning it, just pressing P just means that I don't have
+18:37 to run this again to then re like run the whole thing. And now I can go to docs and I can get a document. Now
+18:45 getting a document just means I'm getting this. I'm getting all the text that's here. All we have to do here is
+18:50 go to create a new credential and we need a client ID and client secret. Now stop this video, watch this video up
+18:56 here if you want to check this out. Uh in case you have never connected Google Docs to your account, just follow the
+19:01 instructions that I follow in the video and you'll have that there. And once you have connected your account, you want to
+19:06 do resource document, which is a thing that we're manipulating. We're changing the action that we're taking is getting.
+19:12 So we're getting the text inside. And now we have to give it the doc ID or
+19:17 URL. So all we have to do here is I assume just copying this and pasting it here. And if I execute the step, this
+19:24 should now give me the text of the actual document. I don't know why it's
+19:29 taking so long. All right. because okay cool I already know I already got the
+19:35 problem here. The reason why it took a lot longer than expected is because 100 items went through which means that it did it 100 times. So before we get to
+19:42 this right what we want to do is actually run the system once for every
+19:48 job and then loop back and run it again for the next job and the next job and the next job and the next jobs. And so
+19:53 what we want to do here is put a loop over items. Which means that now we have 100 items between here and here. And we
+20:00 want to send x amount of items through here and then loop do the whole thing and loop back do the whole thing and
+20:06 loop back until all the jobs are done. The reason why we do that is because we don't want to overwhelm this with a 100
+20:12 requests at a time because it could uh break. So we want to space them out. So if I go here to loop over items,
+20:20 I can see that I have this. So it looks a bit messy. Let me just like this. Just
+20:25 delete this and delete this here. And you have this. So we're saying, hey, we have 100 items coming through. We're
+20:32 only letting one through. Let's just do five. So if I run this, I can see that we're going 100 items, then five items.
+20:38 So only five jobs go through at once. And if I go here, I can take this and
+20:43 then go to the next step. We go through the whole sequence until we loop it back here, right? And this goes to the next
+20:50 job and the next job. All right. Now that we have this, let me actually run this. And it should be quicker than the other one. As you can see, this
+20:56 finished. And now if I go to table, I can see that this is the whole content of the actual resume. Now, why is it
+21:01 giving me five items? All right, it's giving me five items because we're doing a five jobs. Let me actually just do one just to test. Let's just do one so we
+21:08 don't have to see five items. We just have this Michel 123 Main
+21:14 Street, Southampton, UK, and a bunch of stuff that we want, right? Which is all coming from here. So you would have your
+21:20 resume as an example. Now let's just rename this to get get resume and let me
+21:26 put this to green. And now we have to use AI to check
+21:32 whether the job is relevant. So right here I can go to AI and I can use OpenAI
+21:39 message and model. So we're basically replacing the action of us going to chatbt and asking it a question. All we
+21:45 have to do to connect OpenAI to our account is go to platform.openai.com. You can go to the dashboard API keys.
+21:54 Create a new secret key here. You can do an attempt to test. Create a key.
+21:59 You can see this is blurred right now because it's a key. It's a password. And then paste it here. Put the name. Press
+22:05 save. That's it. Now bear in mind, most people don't even mention this, but this is not free as in you still have to pay.
+22:10 So, if you go to your profile and you go to billing, then you got to put some money here. If you're like me, then
+22:15 you're going to have less than $5. The minimum is $5, which will last you quite a long time. Um, yeah, that's fine. So,
+22:21 we have that. We have the credits. Now, the resource is going to be text because that is a thing that we're manipulating.
+22:26 The action that we're taking is messaging a model. The model that we're going to use is 4.1.
+22:33 Uh, I want a model good enough for us to be able to to actually do the task, but also fast enough so we don't have to
+22:38 wait a long time. And so 4.1 mini because this task right here is literally just an AI assistant that
+22:44 allows us to be able to check whether our job is relevant to what we do. And so right here we have a system prompt
+22:51 user and assistant. Now a system prompt is you give a identity to the actual AI
+22:56 so that it sits itself that it is that thing so it will perform better. Now in this case we tell it you are a helpful
+23:04 intelligent job filtering assistant. And then we have the user prompt which in
+23:09 this case is let me put this full screen. Let me place the prompt that I already had previously so I can just
+23:14 walk you through it. There it is. Uh and we have overview. I'm looking for jobs. Your task is to filter them based on the
+23:21 list of attributions and skills that I have. Some jobs may not be relevant which is why I want you to go through each one and let me know whether they
+23:27 are a good fit or not. Context below is a giant list of all my skills. And here I added my skills so that it knows. One
+23:34 thing that we could do actually why am I giving him my skills when I could give him my resume, right? Doesn't
+23:41 make much sense. So I can say context below is my resume. So we give him my
+23:48 resume which you get from content here and then we get the job description which again is a description delete this
+23:57 of right here which you can get right here description text.
+24:02 And then we tell it respond in JSON format verdict true or false. If I'm a fit return true if I'm not a fit return
+24:07 false why do we do it this way is because then it gives us the actual output that we want which is just one word. We just want to know is this a
+24:13 good fit for us or is it not? And so right here I can run this.
+24:22 I forgot to do one thing. As you can see here, the output is in actual JSON which we don't want which is why we have to
+24:27 turn this on. Output continents JSON so that it recognizes it. So it knows that
+24:33 we're doing this as JSON. And if I execute this step now it's giving it to me like this
+24:38 verdict equals false which then helps me to go to the next steps. So get resume then this checks
+24:45 relevance rename and as you can see here this is false and now we want to filter the ones
+24:52 that are false. So to filter simply just go to filter remove items matching a
+24:57 condition. So filter the ones where the verdict equals false
+25:03 no true because then if it's true that means we want it. If it's false that mean we
+25:09 don't want it. I'm going to run five items through just so we can get a variety of different results.
+25:17 He gets to resume. It goes through five items. And now it should give me at least one or two that are a good fit.
+25:23 None of them are good fit. Am I really that bad? I just don't fit any jobs. What jobs do we SDR? What was my resume?
+25:30 AI. Okay, let's just do that kind of went to business. Let's do AI engineer.
+25:36 Let's change up the actual URL. Seems like I'm not a good fit for any job, right? Cuz I put all AI in the actual
+25:42 job and the job itself is for a sales role. So it makes sense. Let's actually run this. So now we're running it with
+25:50 the search URL of a AI engineer. If I go here, I can see that this is running.
+25:56 All right, it just finished 100 items. Five items went through. We got the resume. And how am I not a good fit for
+26:03 this either? Okay, something's wrong here. Surely it
+26:08 has to be wrong. Respond. This is all right. If I go here, I can see that I have data
+26:14 annotation. Is this me or the automation? It's not me, it's you. Uh, but we get the resume. I have AI
+26:22 automation consultant, data analyst, AI transformation recruitment. So, nothing went through as in all of them were
+26:28 false, which is interesting. My resume here. What? I swear this this should be
+26:34 true. So, this is a prompting issue. I'm looking for jobs. You filter them based on the attribution skills I have. Um,
+26:40 some jobs may be relevant, which is why I want you to go through each one and let me know whether or not I'm a Okay,
+26:46 cool. That's my resume. Let me Let me ask it to give me a reason as well,
+26:51 just so I know why. Reason
+26:56 for verdict. So, this is giving me a reason as well. So, let me run this.
+27:02 Let me see exactly why I'm not a good fit. So it just finished running. The job requires applicants to be located in
+27:09 the United States. Okay. All right. Okay. Okay. Okay. Okay. Cool. It's because of the location. So if I put US,
+27:15 I can actually see how that changed it. If it gave me a reason, that means everything was good. Um, now it should
+27:23 give it to me. Hopefully five results. Okay, cool. So two items
+27:29 went through out of five items. If I go here, I can see verdict is false. Although you have proficient in Python
+27:34 and JavaScript, experience with algorithm and solving coding problems, your contact information indicates a UK
+27:39 location. Okay, so we have to also change this plus one. Let me see where you put UK. So let's do US.
+27:48 Cool. So let's try this again. Let me see if more things come through because if it's the actual job itself, my
+27:53 skills, then understandable. But if it's a location, then we can just simply change that in the CV. And be aware of
+27:59 those things cuz if you're applying for a job that is in the US but your CV says that you're in Sweden then obviously not
+28:04 going to work. And as you can see me changing the location made it so that five items out of five went through. Now
+28:09 we have this. I can pin this and this and not this. Not this. And I can make
+28:15 this green. Now we get on to the next step which is AI writing the customized resume. So if
+28:21 I go to the next step um plus I can actually copy this. I can copy this,
+28:28 paste it. Let me rename this to write resume. So,
+28:34 customize resume. The prompt I have right here. Let me just go full screen
+28:39 so you can see it. The resume will be added to a Google doc. So, write it in HTML format. And I have to just change this. So, you're helpful. intelligent
+28:46 resume writing assistant that drafts
+28:53 high converting résumés based on jobs. The resume will be added
+28:59 to a Google doc. So write it in HTML format that I can easily copy paste. Do not output any back uh back text. No,
+29:06 this your first character should be HTML. Yes. Cool. Now that this is done um we have to put the user prompt. If I
+29:13 go full screen, I can remove this and I can put here and I can delete the giant
+29:20 skills and we say I'm looking for. So this will be overview.
+29:25 I'm looking for jobs. Your task is to customize a provided resume using provided job description. The job
+29:30 description will be found here. Description text. Boop. And then the
+29:36 resume will be the one here. Get resume content. and then respond with only
+29:41 customized updated resume nothing else. The resume will be added to Google Docs. So write it in HTML format that I can
+29:46 easily copy paste. Now we want it to be in a certain format because the end result is something that looks like this
+29:54 that has titles that has subtitles that has text um and has all those sort of
+29:59 things. Now because we actually didn't ask it to output this in JSON I can just turn this off. I can unpin this and I
+30:05 can actually execute the step and we're using the same model. It's fine because again speed matters here as well. Uh we
+30:11 don't want to be waiting three four hours but it kind of depends on how you have the system set up. I think as the
+30:17 input we would probably have a Google sheet as a start. I don't know. We'll see. We'll see how we get along. But now
+30:22 that it's customizing resume it does take quite a bit just because it's going through each job and each resume and
+30:27 it's making a new thing. All right. So it just finished and if I go here I can see that we have five items. So five
+30:32 different rs. If I go to JSON, which is where I can see the full thing, I can see that it made the full HTML, which is
+30:38 cool. Now, if I pin this, the next step is actually turning the HTML into markdown. Now, HTML and markdown are
+30:45 just ways of actually formatting text. If I go here and I go here to enter and I press markdown. So, heading one,
+30:55 I put this here, you can see that this turns into heading one. Same thing with heading two, heading two, heading two.
+31:01 And the reason we do that is so that we can see the hierarchy. So we can see that education is the the title. Then we
+31:07 have subtitle which is the number or the name of the actual university. Um and so on. And so with that said we are turning
+31:13 the HTML which is not a language that is understood by Google Docs to markdown
+31:18 which is a language that is understood by Google Docs. So if I go here I can look for HTML
+31:24 um or markdown to HTML. Yeah. Markdown. convert data between markdown and HTML
+31:31 and then HTML to markdown. I can paste. So, drag this across. I can execute the
+31:38 step and this should now turn the HTML into markdown which is this one right here. So, this is the input and this
+31:44 right here is the output with hashtags so that Google Docs understands and then it uses it. So, it actually formats it
+31:51 in a way where we actually understand. I'm going to pin this. And the next step is actually um
+31:57 Google Docs. And we're creating a document. And let's leave this here.
+32:03 Same exact connection as we did before. Document create my drive. So on. And
+32:08 this right here is actually a two-step automation. I'll show you exactly what I mean. The first step is actually making
+32:13 the actual document. So just making the document. CV mik. And then we can put the company name. If I go down here,
+32:20 scrape jobs company name. So cv mika data annotation. I really do
+32:27 like this feature where we get to see the output uh before we run it which is great. Let me do mika here.
+32:34 And now if I run this I should now be able to create five documents. So now
+32:40 it's making the actual documents which is amazing. Now the next step is actually updating the actual document with the text. Now there's only one
+32:47 problem. If I go to Google Docs, Google Docs and I go to update a document,
+32:54 doc ID will be this one ID, I can see that we can add footer, page
+33:00 break, table, table, column, all that stuff as text. And if I add the text here, so the markdown text, the one in
+33:08 data, not the one this because this is HTML, this is markdown. If I add this here to this document, if I execute the
+33:16 step, this should now update the document with the text. But there's just one problem. If I just copy this and I
+33:23 go to the actual resume by just placing the ID at any point here, I should be
+33:28 able to see the markdown. You can see this is now running. We should be able
+33:34 to see the markdown here, but it is not in a way where we actually can read it. It doesn't look like our previous resume. And so now we have to do an
+33:41 additional step which is basically turning this into this and this into
+33:47 this and this into this so that we can actually read it and understand it. Now in order for us to do that we don't have
+33:53 to use this and we have to use a step which I made in my previous automation which is this one right here and I'll
+33:60 show you exactly what we have inside. And this will be the thing that turns the text and gives it to Google Docs. It
+34:06 takes in markdown, but it doesn't actually understand that it's markdown to then format it into a heading. But we
+34:12 still have to turn this into markdown because Google Docs natively does not understand HTML. And so right here, if I
+34:17 go to add ré text, we're introduced to this page. We have patch because this just means updating. And if you have no
+34:23 clue what patch, delete, all this stuff is, I actually covered all of this in my API fundamentals video. You can check it
+34:28 up here. Then we have the URL. Now I will not actually explain the whole thing behind it but just know that this
+34:33 URL allows us to be able to um to update the actual document using the ID which
+34:39 you can get right here ID and use this. It's basically just this URL.
+34:45 You can simply just screenshot this and then put it through chat GBT and then ask it to give it to you. And now for
+34:51 authentication yours looks like this. Now you want to put predefined credential types and then look for Google Docs. Google Docs O2 API which
+35:00 now allows us to be able to connect our account in Google Docs using the API
+35:06 here. Leave this as Google Docs ooth API here. So this will be your account. So we're able to actually connect to Google
+35:11 Docs without having to go through all the different barriers of authorization for JSON itself. So you can use JSON for
+35:17 headers saying hey the thing I'm going to give you this should actually be content is text/HTML. So I'm going to give it
+35:23 the text/h HTML which in this case would be the markdown here
+35:30 the data. Now I'm confused because I previously
+35:35 mentioned that Google Docs only takes in markdown but now I'm giving it HTML. So
+35:40 I just have to test this and see how it actually works. So I still have this as a as the actual thing. This is now
+35:45 running and right here. Okay, cool. Yeah. So right here it doesn't actually format it right. So what I have to do
+35:51 here, let's try actually give it the HTML instead of the actual markdown
+35:58 because when I actually build this in make.com, make.com doesn't need this exact step. It can just take the HTML.
+36:04 But let's actually run this. All right, this is not updating the documents. If I go here, there we go. Okay, so I can see
+36:11 that this is not formatted, right? Which means that I can actually delete this step cuz I don't really need it, right?
+36:18 I just need the HTML that we get from here. Cool. Now once this is done, I can
+36:24 pin this and we can go to the next step. So this this is good. This is also good.
+36:31 And finally, we can add this to our database. So first of all, we have to make a database. So we can just go to
+36:37 Google Sheets and we have this here. Let's name this jobs tracker DB.
+36:43 1 2 3 cuz I think I already have job tracker DB. And then here we can start adding the different fields. So if I go
+36:49 here to Google sheets, I can append a row. Append row in a sheet. I can
+36:56 connect my account by going here. I can sign in with Google. It'll take him to this page. Choose your account. Bring it back. You'll be fine. Sheet within
+37:03 document because that is the thing that we are actually using. The action that we're taking is appending a row which means adding a row to a Google sheet.
+37:10 The document will be jobs tracker DB 1 2 3. The Google sheet will be sheet one.
+37:15 There's no columns. But now we have to look at the columns that we need to add which are link title, company name,
+37:21 company LinkedIn URL, location, salary, posted at description, apply URL,
+37:27 description text, and I believe that's it. And this resume as well. So I just added all this right here. So it
+37:35 actually makes sense. It's all formatted. I'm also going to go here and
+37:40 freeze up to row one. So I can see the job post link, title, seniority level posted at company name, website, salary,
+37:45 description, number of applicants, resume URL, and the application URL. If I go back, I can now refresh and I
+37:52 should be able to see the different columns. So job post link, this is the link, title, title, seniority level. Uh
+38:01 there we go. Seniority level. Uh we have post it at which unpin created document
+38:08 to execute. pen. Okay, whatever. This is fine. Uh,
+38:15 company name will be, let me go back here. Company name, website will be, if
+38:22 you can't find it here, just write website literally company website. There you go. Salary
+38:29 right here. So, we have this, right? We have this here. We can just use this or
+38:35 this. I'm going to go with this for now. We'll see if it works. Description will be description
+38:42 text find it right here. Number of applicants. So applicants
+38:50 there's so much so much text here. Applicant count right here. Resume URL which we can get from the create a
+38:56 document. Let me get the ID. Now one important thing is that we can give it the ID but we have to give it the actual
+39:02 URL. Now, if you don't know, Google Docs actually has the same formatting for Google um for the actual Google Docs. We
+39:10 have this URL, which is https/docs.google.com/documents/d/
+39:17 the id. So, this is going to be the id /edit and then we can remove everything after that. And so, right here we can
+39:23 just paste this because now we can get the URL using the
+39:29 ID and then application URL. So if I go here, application
+39:34 uh application apply URL. Yeah, go here. Let's run
+39:40 this. Let's see what it's all about. Let me execute the workflow. This is not
+39:45 creating the document. Then it will add the resume text inside those documents and give us an error. Why was there an
+39:52 error? The node markdown doesn't exist, but it's used as an expression here. Let me just do content. Does that work?
+40:00 So, it's making the document again and now it should be resuming or should adding the resume text to the actual
+40:08 document. We'll see if it works. Yep. And now it's updating the tracker database right here. So, job title,
+40:15 entry level. Well, it looks like we have the same company. Is this the same job? The way to know if they're the same job
+40:21 is if the numbers here are all the same. But it looks like they're all different. So the same company put five different
+40:28 job post for an A IML developer. So if you want to be an A IML developer, this
+40:33 company really needs it. Uh so go ahead and apply. Here's a link right here. Um now we have the job title, post link,
+40:39 job title, seniority level, post it at. So this is actually a problem because I don't want to see it this way. It doesn't actually make any sense to the
+40:45 normal person cuz we could format it in a way where it makes more sense. Company name, website. If you can go to the
+40:52 website here of the actual company. Great. Salary is empty. Description. Number of
+40:59 applicants who applied resumeé. Okay. So this is the interesting part. Resume
+41:05 education which you can see here based on my actual one. So if I go to resume,
+41:13 let's look at the different the actual difference. So I go to experience AI automation consultant and founder. Built
+41:18 AI operating systems for six and seven figure agencies. Developed a screen resume as AI agent. Perfect. Okay. Yeah.
+41:24 Cool. So I can start to see exactly what it does. So because the role is more so AI IML engineer which is more code and
+41:30 stuff then what it did is that in the actual resume it spoke more so this is the the old one the one I mean the base
+41:37 one this is the new one it said extensively use Python and JavaScript to create and troubleshoot AI and automation workflows although that is
+41:44 not true. Um but you have there right um okay so we have this data analyst says
+41:50 extensively use Python and JavaScript to create and troubleshoot AI automation workflows which is correct and then we
+41:55 have a ton more stuff which basically tailors our resume to that specific job itself and then it did it for every
+42:02 single job right and so if I go here this is a different resume you can read through it this is a different resume
+42:09 and so on and now if you go to the apply URL well seems like we're going to the same exact place even though the job
+42:16 post links or the job posts are different. What I can do here I believe
+42:21 that I can add a step in between dduplicate
+42:26 remove duplicates remove items repeated within current input. Actually this wouldn't work because they're not
+42:33 actually repeated because the variables are different. So that's what it would be. But you can make it so that you
+42:38 don't get the same exact jobs from that same company. So now that we've built
+42:43 the whole thing, let me actually just unpin all of this and I can execute the workflow from the start and we can get
+42:49 all the jobs. We can start getting the resume. Uh we can start checking the relevance, customizing resume, creating
+42:55 the resume itself, adding the text inside and then finishing it off by adding all the jobs up here. I'm going
+43:01 to delete this for now so we can see it from scratch. And whilst this was running, I realized that I missed one
+43:06 crucial step, which is what I mentioned before that we have one job going through all of this. And then we we have
+43:12 to loop it back. So five jobs go here. And then we loop it back. So it gets the
+43:18 next five jobs. The next five jobs until all 100 items are processed. So let me
+43:23 run this again, which will go through five jobs first. So now this filtered five out of five, is making the resume.
+43:29 It's doing all that stuff. and I'll catch you when it finishes for about 20, maybe even 15, probably 10, uh, jobs. As
+43:36 you can see, it went through five and then it looped back and it went through the next five right here. Now, it's
+43:42 finishing up the documents for the last five CVs. It's adding the text inside this document and finally it's adding it
+43:50 back here. So, now we have the actual jobs here, number of applicants. So,
+43:56 these are all different jobs, right? um AI developer. These are similar, but the thing is we can't actually filter
+44:02 them out because they're all different posts. So, they made different posts for the same job, the same company. And we
+44:08 have the resume URL right here for every single one. And we
+44:14 have the application URL that we can now use to apply to the jobs itself, careers. And you can go here and you can
+44:22 start the application process. So, this basically saves you the whole time of you having to go into LinkedIn. check if
+44:27 they are a good fit for you. Then check your resume, then customize the resume, then actually make the resume, bring it
+44:33 back, and then apply. In this case, you have everything else done for you, and you can simply just go inside the link,
+44:41 go here, download it, PDF, and then you can simply just apply for the job. And
+44:47 if you're looking for the full blueprint and automation so you can import it into your own account with all the prompts and the tracking database and the
+44:53 document resume as well. You can check the second link down below which is a school community. Uh you can go to the
+44:58 classroom section templates vault and then right here you'll be able to find the jobs scraper system. Download it
+45:04 import it into your own account and you can start from there. And if you have no clue how to do that you can also go here
+45:09 and you can import the blueprint to any. Now the only catch is not everyone gets in. So put some thoughts into your
+45:14 answers before you apply and I'll see you on the inside. So that right there is just a simple way to build this kind
+45:20 of system. It's just a foundation for it. Now when it comes to actually implementing this to a company, the way
+45:26 that we've done it is we actually used to work with a recruitment agency. So recruitment agency is an agency that
+45:31 basically helps other companies to recruit people to hire people. And so their target market is companies that
+45:36 are currently hiring for people cuz then they can find the applicants, they can give them the jobs and they can do everything for them. And so what we
+45:42 built for them was a system that allowed us to be able to find companies that are hiring for a specific role. Then we get
+45:48 the company website and then we find people within those companies that we can then reach out to. It's sort of like a whole lead generation process which is
+45:55 very very smart and very very efficient for a company that size. And if you want to start and scale your AI automation
+46:01 agency, then check the first link down below which will take you through a video where I walk through my onetoone
+46:06 mentorship program where I get to work with you onetoone to help you start and scale. And if you want to dive deeper into N810, then check out this video up
+46:13 here where I go through a full master NA10 course from zero. With that being said, I hope you found value from this
+46:20 video and I'll see you in the next

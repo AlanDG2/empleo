@@ -1,0 +1,262 @@
+00:00 Hey guys, hope you're doing well. Today
+00:02 
+
+00:02 we are going to be using Cloud Co-work
+00:03 
+
+00:03 to understand how you can look for jobs
+00:05 
+
+00:05 automatically. So step number one, we
+00:07 
+
+00:07 are going to be selecting a folder. I
+00:09 
+
+00:09 have [music] this particular project
+00:10 
+
+00:10 called resume
+00:12 
+
+00:12 example, which is just a folder. I'll
+00:14 
+
+00:14 just go with that. Once you're done with
+00:15 
+
+00:15 that, click on this plus symbol, go to
+00:17 
+
+00:17 connectors, and click on add connector.
+00:20 
+
+00:20 And in connectors, you're going to
+00:22 
+
+00:22 search for Indeed.
+00:26 
+
+00:26 It's going to ask you to sign in. Here
+00:27 
+
+00:27 I'm going to select sign in with Google.
+00:34 
+
+00:34 Okay, so looks like it reset [music]
+00:36 
+
+00:36 Co-work, so I'm just going to select my
+00:38 
+
+00:38 working folder one more time. Provide
+00:40 
+
+00:40 permissions, click on the add connector
+00:42 
+
+00:42 button one more time, [music] and here
+00:44 
+
+00:44 you can see that Indeed is already
+00:45 
+
+00:45 there. So we're good to go. Now, what I
+00:47 
+
+00:47 can basically do is look for
+00:51 
+
+00:51 head of product roles
+00:54 
+
+00:54 in educational companies [music] using
+00:57 
+
+00:57 AI. Now here you could basically put in
+01:00 
+
+01:00 uh descriptions that would work for you.
+01:02 
+
+01:02 Now this is what I'm going to basically
+01:04 
+
+01:04 do, uh and I'll say target
+01:06 
+
+01:06 geo. I'll basically say uh
+01:10 
+
+01:10 Bangalore,
+01:12 
+
+01:12 Singapore,
+01:14 
+
+01:14 Dubai, and [music] uh US.
+01:22 
+
+01:22 Now here you can basically see the query
+01:24 
+
+01:24 that it is actually running. At the end
+01:26 
+
+01:26 of the day, it is just searching in
+01:27 
+
+01:27 Indeed on on your behalf, and it is just
+01:29 
+
+01:29 trying to [music] get the information
+01:31 
+
+01:31 for you. Now look at this, how should I
+01:32 
+
+01:32 focus the search? You could basically,
+01:35 
+
+01:35 [music] you know, let's click on say
+01:37 
+
+01:37 broader product leadership. Uh pull my
+01:40 
+
+01:40 resume and match, or no, just list all
+01:43 
+
+01:43 relevant roles. I'll just go with the
+01:44 
+
+01:44 second option. And here I'll just select
+01:46 
+
+01:46 chat only with applied links.
+01:49 
+
+01:49 So you can now see that it has come up
+01:50 
+
+01:50 with a set of jobs, and it has
+01:52 
+
+01:52 automatically categorized it based on
+01:54 
+
+01:54 the country.
+01:55 
+
+01:55 Now obviously, I have not given it my
+01:57 
+
+01:57 resume, my profile. So, the match is
+01:59 
+
+01:59 purely based [music] on the one-line
+02:01 
+
+02:01 description that I have. In fact, if you
+02:03 
+
+02:03 provide your resume, the job search is
+02:06 
+
+02:06 far more focused,
+02:07 
+
+02:07 >> [music]
+02:07 
+
+02:07 >> and you'll actually get better matches.
+02:09 
+
+02:09 But, just looking at it, I can see that
+02:12 
+
+02:12 there are a few companies that actually
+02:14 
+
+02:14 match my profile.
+02:15 
+
+02:15 Uh but, there are obviously cuz certain
+02:17 
+
+02:17 companies where, you know, my resume
+02:19 
+
+02:19 would not make it. Right? Because it's
+02:21 
+
+02:21 completely not relevant. So, one thing
+02:23 
+
+02:23 is what would be the next step? So, the
+02:25 
+
+02:25 next step is to basically look at each
+02:27 
+
+02:27 of these job descriptions, and you can
+02:29 
+
+02:29 just ask CloudWorks to provide that
+02:31 
+
+02:31 information,
+02:32 
+
+02:32 and you can make company-specific
+02:35 
+
+02:35 research documents.
+02:37 
+
+02:37 If you guys are interested, I'll make a
+02:39 
+
+02:39 video on that. But, basically, the idea
+02:40 
+
+02:40 is to create a presentation saying how
+02:42 
+
+02:42 your profile is suited for that
+02:44 
+
+02:44 particular role in that particular
+02:45 
+
+02:45 company.
+02:47 
+
+02:47 You can then take this document, send it
+02:49 
+
+02:49 to a recruiter, or send it to the right
+02:52 
+
+02:52 person via a reference,
+02:54 
+
+02:54 and then actually have a very good
+02:56 
+
+02:56 chance of getting an interview
+02:57 
+
+02:57 opportunity. All right, so that's it for
+02:59 
+
+02:59 this video. If you found this video
+03:00 
+
+03:00 useful, please do share it and
+03:02 
+
+03:02 subscribe. I'll see you in the next one.
+03:04 
+
+03:04 Bye.

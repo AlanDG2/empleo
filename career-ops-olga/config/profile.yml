@@ -1,0 +1,68 @@
+# Career-Ops Profile Configuration — Olga Ortega
+
+candidate:
+  full_name: "Olga Ortega"
+  email: "olgaortega200@gmail.com"
+  phone: "300 833 1152"
+  location: "Cartagena, Colombia"
+  linkedin: "linkedin.com/in/olgaortegapalomino"
+  portfolio_url: ""
+  github: ""
+
+target_roles:
+  primary:
+    - "Gerente de Proyectos / Project Manager"
+    - "Scrum Master"
+    - "Product Owner"
+  archetypes:
+    - name: "Project Manager / Gerente de Proyectos"
+      level: "Junior-Mid"
+      fit: "primary"
+    - name: "Scrum Master"
+      level: "Junior-Mid"
+      fit: "primary"
+    - name: "Product Owner"
+      level: "Junior-Mid"
+      fit: "secondary"
+    - name: "Project Coordinator / PMO"
+      level: "Junior-Mid"
+      fit: "secondary"
+    - name: "Agile Coach / Coordinador Ágil"
+      level: "Junior"
+      fit: "adjacent"
+
+narrative:
+  headline: "Gerente de Proyectos y Scrum Master con enfoque ágil y orientación a resultados"
+  exit_story: "Administradora de Empresas que evolucionó hacia la gestión de proyectos tecnológicos. Lideré proyectos end-to-end en KAI con metodologías ágiles, coordinando equipos de tech, diseño y negocio. Busco roles de PM / Scrum Master / PO remotos en LATAM."
+  superpowers:
+    - "Gestión de proyectos ágil (Scrum/Kanban): roadmaps, sprints, ciclos de desarrollo"
+    - "Coordinación de equipos multidisciplinarios y remotos (tech, diseño, negocio)"
+    - "Gestión de stakeholders, riesgos y resolución de bloqueos"
+    - "Análisis de KPIs, mejora continua y optimización de procesos"
+  proof_points:
+    - name: "Crecimiento de ventas"
+      url: ""
+      hero_metric: "+15% en ventas con estrategias de comercialización"
+
+compensation:
+  # Estimaciones iniciales — ajustar con datos reales (Glassdoor CO, Computrabajo).
+  target_range: "COP 4M-8M/mes (Colombia) | USD 1.5K-3K/mes (remoto LATAM)"
+  currency: "COP/USD"
+  minimum: "COP 3.5M/mes"
+  location_flexibility: "Remoto preferente (LATAM). Cartagena/Colombia presencial o híbrido también."
+
+location:
+  country: "Colombia"
+  city: "Cartagena"
+  timezone: "COT (UTC-5)"
+  visa_status: "No requiere patrocinio para roles remotos LATAM"
+
+language:
+  modes_dir: "modes"
+  spoken_english: "A2 (básico) — preferir roles en español / equipos hispanohablantes; muchos roles PM remoto exigen inglés, marcarlos como riesgo ALTO"
+  written_english: "A2 (básico)"
+
+cv:
+  output_format: "html"
+
+auto_pdf_score_threshold: 3.5

@@ -1,0 +1,136 @@
+# Portal Scanner Configuration — Pablo Morales (QA Tester junior, mobile/API, GT + LATAM + remoto global)
+# Used by /career-ops scan to discover new offers.
+#
+# Strategy levels: local parser → Playwright → HTTP JSON (api:) → WebSearch.
+# This config relies mainly on WebSearch search_queries (robust, no ATS slug needed).
+# Add verified companies under tracked_companies as you find ones that hire QA in LATAM/remote.
+#
+# NOTE: inglés B2 → NO bloqueamos geografías anglófonas para roles REMOTOS. Pablo puede
+# trabajar en equipos en inglés. Solo bloqueamos roles claramente PRESENCIALES fuera de GT.
+
+# -- Location filter --
+location_filter:
+  always_allow:
+    - "Guatemala"
+    - "LATAM"
+    - "Latin America"
+    - "Latinoamérica"
+    - "Centroamérica"
+    - "Central America"
+  allow:
+    - "Remote"
+    - "Remoto"
+    - "Guatemala"
+    - "LATAM"
+    - "Latin America"
+    - "Latinoamérica"
+    - "Anywhere"
+    - "Worldwide"
+    - "Americas"
+    - "Remote US"          # B2: roles remotos US-facing son viables
+    - "Remote EMEA"
+  block:
+    # Solo presencial/onsite atado a otra geografía
+    - "On-site"
+    - "Onsite"
+    - "Presencial"
+    - "Hybrid - India"
+    - "Bengaluru"
+    - "Relocation required"
+
+# -- Title filter --
+# Al menos 1 positivo debe coincidir y 0 negativos (case-insensitive).
+title_filter:
+  positive:
+    # -- QA / Testing (EN) --
+    - "QA"
+    - "Quality Assurance"
+    - "Test Engineer"
+    - "QA Engineer"
+    - "QA Analyst"
+    - "Test Analyst"
+    - "Quality Engineer"
+    - "Manual Tester"        # Pablo SÍ hace testing manual/funcional
+    - "Mobile QA"
+    - "iOS QA"
+    - "QA Mobile"
+    - "API Test"
+    - "QA Automation"        # objetivo de crecimiento
+    - "Automation QA"
+    - "SDET"                 # stretch
+    - "Tester"
+    # -- QA / Testing (ES) --
+    - "Calidad"
+    - "Aseguramiento de Calidad"
+    - "Analista QA"
+    - "Analista de Calidad"
+    - "Analista de Pruebas"
+    - "Ingeniero de Pruebas"
+    - "Automatización de Pruebas"
+    - "Probador"
+  negative:
+    - "Game Tester"
+    - "Hardware"
+    - "Embedded"
+    - "Firmware"
+    - "Penetration Tester"   # otro perfil de seguridad ofensiva
+  seniority_boost:
+    # Pablo es junior → priorizar entrada
+    - "Junior"
+    - "Jr"
+    - "Trainee"
+    - "Entry"
+    - "Semi Senior"
+    - "Ssr"
+
+# -- Search queries (WebSearch) --
+search_queries:
+  # -- Guatemala / Centroamérica boards --
+  - name: Computrabajo — QA Guatemala
+    query: 'site:gt.computrabajo.com "QA" OR "Tester" OR "Analista de Calidad" OR "Aseguramiento de Calidad"'
+    enabled: true
+
+  - name: LinkedIn — QA Guatemala / remoto
+    query: 'site:linkedin.com/jobs "QA" OR "Tester" OR "QA Engineer" Guatemala OR remoto OR remote'
+    enabled: true
+
+  # -- LATAM boards --
+  - name: GetOnBoard — QA / Tester LATAM
+    query: 'site:getonbrd.com "QA" OR "Tester" OR "Quality Assurance" remoto'
+    enabled: true
+
+  - name: Torre — QA junior remoto LATAM
+    query: 'site:torre.ai "QA" OR "Tester" OR "QA Engineer" junior remote LATAM'
+    enabled: true
+
+  # -- Remote-global boards (B2 inglés → viables) --
+  - name: RemoteOK — QA / Tester
+    query: 'site:remoteok.com "QA Engineer" OR "QA" OR "Test Engineer" OR "Mobile QA"'
+    enabled: true
+
+  - name: WeWorkRemotely — QA / Testing
+    query: 'site:weworkremotely.com "QA" OR "Quality Assurance" OR "Test Engineer"'
+    enabled: true
+
+  - name: Himalayas — QA remote Americas
+    query: 'site:himalayas.app "QA" OR "QA Engineer" OR "Mobile QA" remote Americas OR LATAM'
+    enabled: true
+
+  # -- Stack / nicho específico de Pablo --
+  - name: Mobile / iOS QA remoto
+    query: '"Mobile QA" OR "iOS QA" OR "QA Mobile" ("iOS" OR "SwiftUI" OR "Appium") remote LATAM OR Americas'
+    enabled: true
+
+  - name: Fintech / Banking QA LATAM
+    query: 'fintech OR banking "QA" OR "Tester" OR "Quality Assurance" remoto LATAM OR Guatemala'
+    enabled: true
+
+  - name: API QA — Postman / SOAPUI
+    query: '"QA" OR "Test Engineer" ("Postman" OR "SOAPUI" OR "API testing") remote LATAM OR Americas'
+    enabled: true
+
+# -- Tracked companies --
+# Vacío a propósito: añadiremos empresas con ATS verificado (Greenhouse/Lever/Ashby)
+# que contraten QA junior en GT/LATAM/remoto, a medida que las identifiquemos.
+# Para evaluar una vacante puntual: pega su URL en data/pipeline.md y corre /career-ops pipeline.
+tracked_companies: []

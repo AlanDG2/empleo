@@ -1,0 +1,112 @@
+# Portal Scanner Configuration — Olga (PM / Scrum Master / PO, LATAM + Colombia)
+
+# -- Location filter --
+location_filter:
+  always_allow:
+    - "Colombia"
+    - "Cartagena"
+    - "Bogotá"
+    - "Medellín"
+    - "LATAM"
+    - "Latin America"
+    - "Latinoamérica"
+  allow:
+    - "Remote"
+    - "Remoto"
+    - "Colombia"
+    - "LATAM"
+    - "Latin America"
+    - "Latinoamérica"
+    - "Anywhere"
+    - "Americas"
+  block:
+    - "India"
+    - "United Kingdom"
+    - "London"
+    - "Germany"
+    - "France"
+    - "Singapore"
+    - "Japan"
+    - "Australia"
+
+# -- Title filter --
+title_filter:
+  positive:
+    # -- ES --
+    - "Gerente de Proyectos"
+    - "Jefe de Proyecto"
+    - "Líder de Proyecto"
+    - "Lider de Proyecto"
+    - "Coordinador de Proyectos"
+    - "Coordinadora de Proyectos"
+    - "Director de Proyecto"
+    - "Gestor de Proyectos"
+    - "Scrum Master"
+    - "Product Owner"
+    - "Dueño de Producto"
+    - "Coordinador Ágil"
+    - "Agilista"
+    - "Project"
+    # -- EN --
+    - "Project Manager"
+    - "Project Coordinator"
+    - "Product Owner"
+    - "Product Manager"
+    - "Delivery Manager"
+    - "Program Manager"
+    - "Agile Coach"
+    - "PMO"
+    - "Agile"
+    - "Ágil"
+  negative:
+    - "Intern"
+    - "Internship"
+    - "Practicante"
+    - "Pasante"
+    - "Aprendiz"
+    - "Estágio"
+    - "Developer"
+    - "Desarrollador"
+    - "Engineer"
+    - "Ingeniero de Software"
+    - "Vendedor"
+  seniority_boost:
+    - "Senior"
+    - "Sr"
+    - "Lead"
+    - "Líder"
+    - "Jefe"
+    - "Director"
+
+# -- Search queries (WebSearch) --
+search_queries:
+  - name: GetOnBoard — PM / Scrum / PO remoto LATAM
+    query: 'site:getonbrd.com "Project Manager" OR "Scrum Master" OR "Product Owner" OR "Gerente de Proyectos" remoto'
+    enabled: true
+
+  - name: Computrabajo — PM / Scrum / PO Colombia
+    query: 'site:co.computrabajo.com "Gerente de Proyectos" OR "Scrum Master" OR "Product Owner" OR "Coordinador de Proyectos"'
+    enabled: true
+
+  - name: elempleo — PM / ágil Colombia
+    query: 'site:elempleo.com "Gerente de Proyectos" OR "Scrum Master" OR "Product Owner" OR "Coordinador de Proyectos"'
+    enabled: true
+
+  - name: LinkedIn — PM / Scrum Colombia/LATAM
+    query: 'site:linkedin.com/jobs "Project Manager" OR "Scrum Master" OR "Product Owner" Colombia OR LATAM remoto'
+    enabled: true
+
+  - name: hireline — PM / Scrum LATAM
+    query: 'site:hireline.io "Project Manager" OR "Scrum Master" OR "Product Owner" remoto Colombia OR LATAM'
+    enabled: true
+
+  - name: Torre — PM / Scrum remoto LATAM
+    query: 'site:torre.ai "Project Manager" OR "Scrum Master" OR "Product Owner" remote LATAM'
+    enabled: true
+
+  - name: Remoto en español — PM ágil
+    query: '"Gerente de Proyectos" OR "Scrum Master" OR "Product Owner" remoto LATAM español ágil Scrum'
+    enabled: true
+
+# -- Tracked companies --
+tracked_companies: []

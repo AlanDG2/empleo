@@ -1,0 +1,505 @@
+00:00 I built a $10,000 LinkedIn outreach
+00:03 
+
+00:03 automation using Cloud Co-work. And if
+00:05 
+
+00:05 you already have a spreadsheet of leads,
+00:07 
+
+00:07 partnerships, or past conversations,
+00:10 
+
+00:10 you're probably sitting on the exact
+00:12 
+
+00:12 same opportunity. In this video, I'm
+00:14 
+
+00:14 going to show you how we built an
+00:16 
+
+00:16 outreach system that runs in the
+00:18 
+
+00:18 background, sends personalized LinkedIn
+00:20 
+
+00:20 connection notes, and already started
+00:22 
+
+00:22 bringing conversations back. To build
+00:25 
+
+00:25 all of this, I used Cloud Co-work. It's
+00:27 
+
+00:27 an AI desktop agent from Anthropic,
+00:29 
+
+00:29 which means it can actually do work on
+00:32 
+
+00:32 your computer, not just chat. It can run
+00:35 
+
+00:35 multiple tasks at the same time and
+00:37 
+
+00:37 automate actions in your browser. That's
+00:39 
+
+00:39 huge because LinkedIn lives in the
+00:41 
+
+00:41 browser, so Claude can literally click
+00:44 
+
+00:44 through the steps for you. So, while
+00:46 
+
+00:46 you're living your life, it can read and
+00:48 
+
+00:48 update spreadsheets, create files,
+00:50 
+
+00:50 organize folders, and execute browser
+00:53 
+
+00:53 steps to get the job done. It can also
+00:56 
+
+00:56 connect to other apps via MCP, which is
+00:58 
+
+00:58 model context protocol. And it's
+01:00 
+
+01:00 basically a universal remote that lets
+01:02 
+
+01:02 Claude talk to different tools. And this
+01:05 
+
+01:05 is exactly what we're doing today. We're
+01:08 
+
+01:08 taking a spreadsheet and using it for
+01:10 
+
+01:10 personalized LinkedIn outreach at scale.
+01:13 
+
+01:13 Now, let me show you the exact workflow
+01:16 
+
+01:16 we built. So, here's a bit of context.
+01:18 
+
+01:18 My husband runs a business called
+01:20 
+
+01:20 Podstar, where he connects company
+01:22 
+
+01:22 founders with global podcasts. Over
+01:24 
+
+01:24 time, he built a pretty large database
+01:26 
+
+01:26 of podcast hosts, people he either
+01:28 
+
+01:28 called pitched through email or
+01:30 
+
+01:30 collaborated with through his clients.
+01:32 
+
+01:32 LinkedIn is his main relationship
+01:35 
+
+01:35 engine. That's where he strengthens
+01:37 
+
+01:37 connections and open doors for his
+01:40 
+
+01:40 clients. So, he already has a
+01:42 
+
+01:42 spreadsheet full of warm context he can
+01:44 
+
+01:44 use for better outreach. Let me quickly
+01:47 
+
+01:47 show you what we're working with inside
+01:49 
+
+01:49 the database. We have the podcast host
+01:52 
+
+01:52 name, the podcast LinkedIn profile link,
+01:55 
+
+01:55 the podcast name, the podcast theme,
+01:57 
+
+01:57 meaning the niche, the match speakers,
+01:60 
+
+01:60 which client he previously pitched to
+02:02 
+
+02:02 that show, and the last contact date,
+02:05 
+
+02:05 which was usually done by email. This is
+02:07 
+
+02:07 important because when you plan your
+02:09 
+
+02:09 outreach, you need to look at the data
+02:11 
+
+02:11 you already have and decide what fields
+02:14 
+
+02:14 actually matters for personalization.
+02:17 
+
+02:17 What should the AI reference based on
+02:19 
+
+02:19 what makes someone reply? The first
+02:21 
+
+02:21 thing we did was take the data we
+02:23 
+
+02:23 already had and start planning the
+02:25 
+
+02:25 prompt we would send to Claude using
+02:28 
+
+02:28 JGBT. We started with the outreach
+02:30 
+
+02:30 message itself. We planned to send this
+02:33 
+
+02:33 as a LinkedIn connection request with a
+02:35 
+
+02:35 note and LinkedIn has a hard limit of
+02:38 
+
+02:38 300 characters for that note. So, we
+02:41 
+
+02:41 asked JGPT to write a message template
+02:44 
+
+02:44 based on the exact fields we wanted it
+02:46 
+
+02:46 to pull from our spreadsheet. Here's the
+02:49 
+
+02:49 version we chose. Once the message was
+02:51 
+
+02:51 ready, we gave JGPT the workflow step by
+02:54 
+
+02:54 step in plain exact instructions. Here's
+02:57 
+
+02:57 the action order. One, generate the
+02:60 
+
+02:60 message for each row using the template
+03:03 
+
+03:03 and fill in the missing variables from
+03:05 
+
+03:05 the spreadsheet. Two, send me the
+03:08 
+
+03:08 updated spreadsheet and ask for approval
+03:10 
+
+03:10 before starting outreach. Three, after
+03:13 
+
+03:13 approval, open each person's LinkedIn
+03:16 
+
+03:16 profile using the link in the
+03:17 
+
+03:17 spreadsheet. Four, click more, connect,
+03:22 
+
+03:22 add a note, and send the personalized
+03:24 
+
+03:24 note for that specific row. If we're
+03:26 
+
+03:26 already connected on LinkedIn, go back
+03:29 
+
+03:29 in the spreadsheet, mark it as already
+03:31 
+
+03:31 connected, and don't send anything. Then
+03:34 
+
+03:34 we took that full prompt and moved into
+03:36 
+
+03:36 Claude to actually build the automation.
+03:38 
+
+03:38 And from here, it's shockingly simple.
+03:41 
+
+03:41 First, make sure you have the Claude
+03:43 
+
+03:43 desktop app installed. Open it and at
+03:46 
+
+03:46 the top, switch to Co-work. Quick side
+03:48 
+
+03:48 note, to use Co-work, you will need the
+03:51 
+
+03:51 Pro plan. So, if you don't have it yet,
+03:53 
+
+03:53 set that up before you start. Once
+03:55 
+
+03:55 you're ready, just paste the prompt you
+03:57 
+
+03:57 build in Chad GPT, attach your
+03:59 
+
+03:59 spreadsheet, and send it. Claude sent
+04:02 
+
+04:02 the spreadsheet back with the outreach
+04:04 
+
+04:04 messages it generated using the template
+04:07 
+
+04:07 and the data from our table. After a
+04:09 
+
+04:09 quick review to make sure everything
+04:11 
+
+04:11 looked right, we asked it to test just
+04:14 
+
+04:14 one row first to message only one person
+04:17 
+
+04:17 just to confirm everything worked
+04:19 
+
+04:19 exactly the way we expected. It pulled
+04:21 
+
+04:21 the details from the first row. And to
+04:24 
+
+04:24 access Chrome, it asked us to install
+04:27 
+
+04:27 the Claude Chrome extension. Once the
+04:29 
+
+04:29 extension was installed, we confirm we
+04:32 
+
+04:32 were connected and it started running
+04:34 
+
+04:34 the test. At this point, you just need
+04:37 
+
+04:37 to give Claude permission to work in
+04:39 
+
+04:39 your browser on LinkedIn like you can
+04:41 
+
+04:41 see here and you're good to go. Now you
+04:44 
+
+04:44 can see how it opens the LinkedIn
+04:46 
+
+04:46 profile from the link in the table,
+04:49 
+
+04:49 clicks connect, and adds the note it
+04:52 
+
+04:52 generated. At the end, it returns a
+04:54 
+
+04:54 summary of what it did. The test was
+04:56 
+
+04:56 successful, so we asked it to run 10
+04:58 
+
+04:58 more connection requests. You can see
+05:01 
+
+05:01 how it's working. I fast forwarded the
+05:03 
+
+05:03 video, but it took around 5 minutes to
+05:06 
+
+05:06 complete everything. A quick heads up
+05:08 
+
+05:08 before you go build your own automation.
+05:10 
+
+05:10 If you're on a free LinkedIn account,
+05:12 
+
+05:12 you can only add a personalized note to
+05:15 
+
+05:15 up to five connections requests per
+05:17 
+
+05:17 month. So, if you want to run this exact
+05:20 
+
+05:20 automation inside LinkedIn, it's best to
+05:22 
+
+05:22 have LinkedIn premium. That said, Cloud
+05:25 
+
+05:25 can automate anything you can open in
+05:27 
+
+05:27 your browser. So, LinkedIn isn't the
+05:29 
+
+05:29 only way to use this. And if you do have
+05:32 
+
+05:32 premium, you can send unlimited
+05:35 
+
+05:35 personalized notes with your connection
+05:37 
+
+05:37 requests. But please don't take
+05:40 
+
+05:40 unlimited as spam the entire database.
+05:44 
+
+05:44 You can hurt your account health and
+05:46 
+
+05:46 worst case trigger restrictions. So,
+05:49 
+
+05:49 don't tell Claude run everything. Break
+05:52 
+
+05:52 your list into small chunks, run a
+05:55 
+
+05:55 limited number per day, and keep it
+05:57 
+
+05:57 gradual just to avoid setting off
+06:00 
+
+06:00 LinkedIn's bot detection. So, that's
+06:02 
+
+06:02 just one example of how you can use
+06:05 
+
+06:05 Cloud Co-work to build outreach
+06:06 
+
+06:06 automations. And honestly, this is only
+06:09 
+
+06:09 the beginning because even if you don't
+06:11 
+
+06:11 have clean data yet, you can use Claude
+06:14 
+
+06:14 in the browser to collect the
+06:16 
+
+06:16 information you need, build your table,
+06:18 
+
+06:18 and then run outreach on top of it.
+06:21 
+
+06:21 Cloud can also run multiple tasks in
+06:23 
+
+06:23 parallel. So don't be afraid to test and
+06:26 
+
+06:26 iterate. There are a lot more use cases
+06:29 
+
+06:29 we could build with this tool and I
+06:31 
+
+06:31 genuinely think it's a gamecher for
+06:34 
+
+06:34 outreach because it can actually work
+06:36 
+
+06:36 for you in the background. If you like
+06:38 
+
+06:38 this video and you want me to show more
+06:41 
+
+06:41 real examples of using cloud co-work,
+06:43 
+
+06:43 drop a comment and tell me what you want
+06:46 
+
+06:46 to automate next.
+06:48 
+
+06:48 Thank you so much for watching and I'll
+06:50 
+
+06:50 see you in the next

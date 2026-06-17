@@ -1,0 +1,11 @@
+# Dependencias (NO se suben; se regeneran con: npm install)
+node_modules/
+**/node_modules/
+
+# Cache de Playwright / navegadores (se regenera)
+**/.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
